@@ -45,7 +45,7 @@ return [
     'FMLAN_40' => "Adresář obrázků - novinek",
     'FMLAN_43' => "Smazat vybrané soubory",
     'FMLAN_46' => "Potvrďte prosím, že chcete smazat vybrané soubory.",
-    'FMLAN_47' => "Nahráno uživatelem",
+    'FMLAN_47' => "Soubory nahrané uživateli",
     'FMLAN_48' => "Přesunout vyznačené do",
     'FMLAN_49' => "Potvrďte prosím přesun vybraných souborů.",
     'FMLAN_50' => "Přesunout",

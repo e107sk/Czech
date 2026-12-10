@@ -26,7 +26,7 @@ return [
     'LANUPLOAD_11' => "Soubor nebyl nahrán. Název souboru:",
     'LANUPLOAD_13' => "Chybí dočasná složka",
     'LANUPLOAD_14' => "Zápis souboru selhal",
-    'LANUPLOAD_15' => "Nahrávání souborů není povoleno",
+    'LANUPLOAD_15' => "Nahrání souborů není povoleno",
     'LANUPLOAD_16' => "Chyba: neznámá",
     'LANUPLOAD_17' => "Nepovolený název nahrávaného souboru",
     'LANUPLOAD_18' => "Nahrávaný soubor překračuje přípustné limity.",

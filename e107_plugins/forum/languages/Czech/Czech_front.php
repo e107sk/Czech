@@ -44,7 +44,7 @@ return [
     'LAN_FORUM_0012' => "Moje příspěvky", // LAN_431",
     'LAN_FORUM_0013' => "Moje nastavení", // LAN_432",
     'LAN_FORUM_0014' => "Můj profil", // LAN_435",
-    'LAN_FORUM_0015' => "Moje obrázky", // FORLAN_442",
+    'LAN_FORUM_0015' => "Moje nahrané soubory", // FORLAN_442",
     'LAN_FORUM_0016' => "Pravidla fóra", // LAN_433",
     'LAN_FORUM_0017' => "Zobrazit statistiky fóra", // LAN_441",
     'LAN_FORUM_0018' => "Vítej", // LAN_30",
@@ -305,7 +305,7 @@ return [
 
 // ---- Uploads ----------
 
-    'LAN_FORUM_7001' => "Nahrání souborů do fóru",
+    'LAN_FORUM_7001' => "Nahrané soubory ve fóru",
     'LAN_FORUM_7002' => "Soubor byl odstraněn", // LAN_FORUM_7002",
     'LAN_FORUM_7003' => "Chyba: Soubor nelze odstranit", // LAN_FORUM_7003",
     'LAN_FORUM_7004' => "Soubor smazán", // LAN_FORUM_7004",

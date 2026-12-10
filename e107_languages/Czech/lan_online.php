@@ -45,7 +45,7 @@ return [
     'SEARCH' => "Vyhledávání",
     'STATS' => "Statistiky webu",
     'SUBMITNEWS' => "Vložit novinky",
-    'UPLOAD' => "Nahrávání soubrorů",
+    'UPLOAD' => "Nahrané soubory",
     'USERPAGE' => "Profily uživatelů",
     'USERSETTINGS' => "Uživatelské nastavení",
     'ONLINE' => "Uživatelů online",

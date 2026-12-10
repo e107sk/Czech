@@ -41,7 +41,7 @@ return [
     'NM_LAN_2' => "Dokončení odeslání hromadné pošty",
     'NM_LAN_3' => "E-mailová adresa =>",
     'NF_LAN_1' => "Události souborů",
-    'NF_LAN_2' => "Nahrání souboru uživatelem",
+    'NF_LAN_2' => "Soubor nahraný uživatelem",
     'LAN_NOTIFY_01' => "Události",
     'NU_LAN_10' => "Změna IP adresy uživatele",
 ];
