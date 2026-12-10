@@ -13,12 +13,12 @@
 */
 
 return [	
-    'NFPM_LAN_1' => "Téma",
+    'NFPM_LAN_1' => "Vlákno",
     'NFPM_LAN_2' => "Odeslal",
     'NFPM_LAN_3' => "Zobrazení",
     'NFPM_LAN_4' => "Odpovědí",
     'NFPM_LAN_5' => "Poslední příspěvek",
-    'NFPM_LAN_6' => "Témata",
+    'NFPM_LAN_6' => "Vlákna",
     'NFPM_LAN_7' => "od",
 	
     'NFPM_L1' => "Tento plugin po aktivaci a následném nastavení v administraci, Umožní na hlavní straně zobrazovat seznam posledních příspěvků fóra.",
@@ -37,12 +37,12 @@ return [
     'NFPM_L14' => "Nastavení pluginu bylo uloženo.",
     'NFPM_L15' => "Řadit od posledního příspěvku fóra. Jinak přednastaveno od posledního tématu",
     'NFPM_L16' => "[uživatel smazán]",
-    'NFPM_L17' => "Nové příspěvky v populárních tématech",
+    'NFPM_L17' => "Nové příspěvky v populárním vlákně",
     'NFPM_L18' => "Nové příspěvky",
-    'NFPM_L19' => "Žádné nové příspěvky v populárních tématech",
+    'NFPM_L19' => "Žádné nové příspěvky v populárním vlákně",
     'NFPM_L20' => "Žádné nové příspěvky",
-    'NFPM_L21' => "Zvýrazněné téma",
-    'NFPM_L22' => "Zamknout zvýrazněné téma",
+    'NFPM_L21' => "Zvýrazněné vlákno",
+    'NFPM_L22' => "Uzavřené zvýrazněné vlákno",
     'NFPM_L23' => "Oznámení",
-    'NFPM_L24' => "Zamknout téma",
+    'NFPM_L24' => "Uzavřené vlákno",
 ];

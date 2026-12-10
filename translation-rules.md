@@ -10,8 +10,9 @@
 * Permission = oprávnění
 * Plugin = plugin (plugin, pluginu, pluginy, pluginů, pluginem); ne doplněk, modul, rozšíření. „modul“ zůstává jen tam, kde nejde o plugin e107 (např. PHP modul ldap). Názvy souborů, cesty, plugin.xml a klíče se nemění.
 * site, the site = web; často se vynechává
-* Sticky = připnutá (novinka)
+* Sticky = připnutá (novinka), připnuté (vlákno)
 * User = uživatel (účet).
 * template = šablona (ne vzhled, ne téma)
 * Theme = téma (téma, tématu, témata, témat); ne vzhled, šablona, motiv. Téma je středního rodu: nové téma, vaše téma, tato témata, která…
+* Thread = vlákno (vlákna, vláken); Topic = téma. Podle anglického slova v klíči.
 * upload (sloveso) = nahrát; upload (úkon) = nahrání; uploads, my uploads, this upload = nahrané soubory / nahraný soubor; uploaded = nahraný. Názvy jako upload_max_filesize se nemění.
