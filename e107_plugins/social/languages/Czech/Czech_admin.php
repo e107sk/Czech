@@ -55,7 +55,7 @@ return [
     'LAN_SOCIAL_ADMIN_40' => "Aktualizovat uživatelské zobrazované jméno",
     'LAN_SOCIAL_ADMIN_41' => "Aktualizovat uživatelský avatar",
     'LAN_SOCIAL_ADMIN_42' => "Vlastní obrázek",
-    'LAN_SOCIAL_ADMIN_43' => "Pro pokračování v používání tohoto doplňku je vyžadována [aktualizace databáze].",
+    'LAN_SOCIAL_ADMIN_43' => "Pro pokračování v používání tohoto pluginu je vyžadována [aktualizace databáze].",
     'LAN_SOCIAL_ADMIN_44' => "Přidat nového poskytovatele",
     'LAN_SOCIAL_ADMIN_45' => "Tito poskytovatelé sociálního přihlášení jsou aktuálně nakonfigurováni.\nPokud je zapnutý hlavní přepínač [b]Sociální registrace/přihlášení[/b], lze každého poskytovatele v této tabulce, který je také zapnutý, použít pro registraci a přihlášení uživatelů. Pokud zde vyprázdníte pole poskytovatele a uložíte, přesune se do sekce [b]Přidat nového poskytovatele[/b].",
     'LAN_SOCIAL_ADMIN_46' => "Toto jsou dostupní poskytovatelé sociálního přihlášení, kteří nebyli nakonfigurováni. Jakmile zde nakonfigurujete a uložíte poskytovatele, přejde do části [b] Sociální registrace/přihlášení [/b].",

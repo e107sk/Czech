@@ -15,7 +15,7 @@
 
 return [
     'LAN_PLUGIN_DOWNLOAD_NAME' => "Soubory ke stažení",
-    'LAN_PLUGIN_DOWNLOAD_DIZ' => "Tento modul je plně vybavený systém stahování souboru",
+    'LAN_PLUGIN_DOWNLOAD_DIZ' => "Tento plugin je plně vybavený systém stahování souboru",
     'LAN_DL_NT_01' => "Oznámené nefunkční soubory",
     'LAN_DL_NT_02' => "Následující soubory byli nahlášeny jako poškozené:",
     'LAN_DL_NT_03' => "Soubor byl ohlášen [x] s následující poznámkou:",

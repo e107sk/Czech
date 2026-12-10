@@ -75,7 +75,7 @@ Jestliže jste soubor upravili záměrně, pak se není třeba ničeho obávat a
     'FR_LAN_33' => "Začít",
     'FS_LAN_1' => "Vytvořit snímek obrzovky",
     'FS_LAN_2' => "Absolutní cesta kořenového adresáře pro uložení snímku",
-    'FS_LAN_3' => "Vytvoření snímku pro doplněk: (Doplněk bude uveden pouze případě, že v kořenovém adresáři doplňku existuje zapisovatelný soubor e_inspect.php.)",
+    'FS_LAN_3' => "Vytvoření snímku pro plugin: (Plugin bude uveden pouze případě, že v kořenovém adresáři pluginu existuje zapisovatelný soubor e_inspect.php.)",
     'FS_LAN_4' => "Vybrat...",
     'FS_LAN_5' => "Vytvořit snímek aktuálních nebo zastaralých souborů",
     'FS_LAN_6' => "Aktuálních",

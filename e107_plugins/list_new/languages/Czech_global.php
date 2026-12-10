@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_LIST_NEW_NAME' => "Přehled",
-    'LAN_PLUGIN_LIST_NEW_DESCRIPTION' => "Tento doplněk umožňuje zobrazit seznam posledních příspěvků, položek ve všech kategoriích vašich stránek. Zobrazí všechny aktuality od vaší poslední návštěvy. Je dostupné i ve formě menu. Všechny vlastnosti můžete nastavit v administraci.",
+    'LAN_PLUGIN_LIST_NEW_DESCRIPTION' => "Tento plugin umožňuje zobrazit seznam posledních příspěvků, položek ve všech kategoriích vašich stránek. Zobrazí všechny aktuality od vaší poslední návštěvy. Je dostupné i ve formě menu. Všechny vlastnosti můžete nastavit v administraci.",
 ];

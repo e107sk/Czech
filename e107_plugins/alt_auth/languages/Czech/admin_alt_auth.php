@@ -85,7 +85,7 @@ return [
     'LAN_ALT_63' => "Popis",
     'LAN_ALT_64' => "Typ",
     'LAN_ALT_65' => "Alternativní ověřování",
-    'LAN_ALT_66' => "Tento doplněk umožňuje alternativní metody ověřování.",
+    'LAN_ALT_66' => "Tento plugin umožňuje alternativní metody ověřování.",
     'LAN_ALT_67' => "Konfigurovat Alt auth",
     'LAN_ALT_68' => "Služba alternativního ověřování je nyní nastavena. Nyní musíte nakonfigurovat preferovanou metodu.",
     'LAN_ALT_69' => "",

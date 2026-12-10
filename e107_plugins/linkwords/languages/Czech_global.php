@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_LINKWORDS_NAME' => "Linkwords (Slovní odkazy)",
-    'LAN_PLUGIN_LINKWORDS_DESCRIPTION' => "Tento doplněk vytvoří z vybraných slov odkazy.",
+    'LAN_PLUGIN_LINKWORDS_DESCRIPTION' => "Tento plugin vytvoří z vybraných slov odkazy.",
 ];

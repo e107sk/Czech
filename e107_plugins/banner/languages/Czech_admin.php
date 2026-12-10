@@ -40,5 +40,5 @@ return [
     'BNRLAN_48' => "Všechny vybrané kampaně (žádné vykreslování boxu)",
     'BNRLAN_50' => "Lokální",
     'BNRLAN_51' => "Vzdálený",
-    'BNRLAN_HELP_02' => "Tento doplněk dovoluje spravovat reklamu na vašich webových stránkách. [br][br] Při vytváření nového reklamního baneru můžete pro přihlášení klienta vytvořit uživatelské jméno a heslo a kontrolovat průběh celé kampaně. [br][br]Reklamu můžete aktivovat pomocí správce nabídek a tam můžete provádět další konfiguraci.",
+    'BNRLAN_HELP_02' => "Tento plugin dovoluje spravovat reklamu na vašich webových stránkách. [br][br] Při vytváření nového reklamního baneru můžete pro přihlášení klienta vytvořit uživatelské jméno a heslo a kontrolovat průběh celé kampaně. [br][br]Reklamu můžete aktivovat pomocí správce nabídek a tam můžete provádět další konfiguraci.",
 ];

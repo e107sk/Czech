@@ -62,7 +62,7 @@ return [
     'FORLAN_47' => "Povolit upozornění emailem",
     'FORLAN_48' => "Povolit uživatelům možnost zasílání emailů, pokud někdo odpoví na jejich příspěvek",
     'FORLAN_49' => "Povolit ankety",
-    'FORLAN_50' => "Povolit uživatelům zakládat ankety ve fóru - doplněk ANKETY musí být nainstalován",
+    'FORLAN_50' => "Povolit uživatelům zakládat ankety ve fóru - plugin ANKETY musí být nainstalován",
     'FORLAN_51' => "Povolit sledování",
     'FORLAN_52' => "Povolit uživatelům sledování nových odpovědí v tématech emailem",
     'FORLAN_53' => "Předpona emalů",
@@ -78,7 +78,7 @@ return [
     'FORLAN_63' => "Hodnosti",
 // 'FORLAN_64' => "Enter your levels here, if left blank generic stars will be used to denote level. Separate levels with comma. Maximum of 10 levels, lowest first.",
     'FORLAN_65' => "Titulek Fóra",
-    'FORLAN_66' => "Doplněk ankety není nainstalován",
+    'FORLAN_66' => "Plugin ankety není nainstalován",
 
     'FORLAN_70' => "Povolit přílohy (soubory/obrázky)",
     'FORLAN_71' => "Povolit uživatelům nahrát soubor nebo obrázek k příspěvku,",

@@ -17,7 +17,7 @@
 //define("POLL_ADLAN03", "Configure polls");//LAN_CONFIGURE
 
 return [
-    'POLL_ADLAN04' => "Anketový doplněk byl úspěšně nainstalován. K vložení nové ankety, klikni na ikonu Ankety v sekci doplňků na úvodní administrační stránce, a nezapomeňte aktivovat anketu pomocí menu ankety.",
+    'POLL_ADLAN04' => "Anketový plugin byl úspěšně nainstalován. K vložení nové ankety, klikni na ikonu Ankety v sekci pluginů na úvodní administrační stránce, a nezapomeňte aktivovat anketu pomocí menu ankety.",
    
     //'LAN_AL_POLL_02' => "Poll updated", //not used
     //'LAN_AL_POLL_03' => "Poll added", //not used

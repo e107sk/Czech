@@ -19,5 +19,5 @@ return [
     'LAN_HEADER_03' => "Váš server běží se zapnutým omezením basedir. To znemožňuje použití souborů mimo váš domovský adresář, a proto to může ovlivnit některé skripty, například správce souborů.",
     'LAN_HEADER_04' => "Administrační oblast",
     'LAN_HEADER_05' => "jazyk zobrazený v administrátorské oblasti",
-    'LAN_HEADER_06' => "Informace o doplňcích",
+    'LAN_HEADER_06' => "Informace o pluginech",
 ];

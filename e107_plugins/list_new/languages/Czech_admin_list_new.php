@@ -24,8 +24,8 @@
 return [
     'PAGE_NAME' => "Přehled nových položek",
     'LIST_PLUGIN_3' => "Nastavení hlavního menu",
-    'LIST_PLUGIN_4' => "Doplněk přehled aktualit je nyní připraven k použití.",
-    'LIST_PLUGIN_6' => "Tento doplněk není nainstalován.",
+    'LIST_PLUGIN_4' => "Plugin přehled aktualit je nyní připraven k použití.",
+    'LIST_PLUGIN_6' => "Tento plugin není nainstalován.",
     'LIST_ADMIN_1' => "Aktuálně",
     'LIST_ADMIN_2' => "aktualizovat nastavení",
     'LIST_ADMIN_3' => "Nastavení aktualizováno",

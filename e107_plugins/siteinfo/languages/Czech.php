@@ -23,5 +23,5 @@ return [
     'COUNTER_L5' => "unikátní",
     'COUNTER_L6' => "Místo...",
     'COUNTER_L7' => "Počítadlo",
-    'COUNTER_L8' => "Upozornění: <b>Statistiky jsou vypnuty.</b><br>Chcete-li je aktivovat, je třeba nainstalovat dopněk Statistiky v <a href=''.e_ADMIN.'plugin.php'>Správci doplňků</a>, pak ji aktivovat na <a href=''.e_PLUGIN.'log/admin_config.php'>konfigurační stránce</a>.",
+    'COUNTER_L8' => "Upozornění: <b>Statistiky jsou vypnuty.</b><br>Chcete-li je aktivovat, je třeba nainstalovat plugin Statistiky v <a href=''.e_ADMIN.'plugin.php'>Správci pluginů</a>, pak ji aktivovat na <a href=''.e_PLUGIN.'log/admin_config.php'>konfigurační stránce</a>.",
 ];

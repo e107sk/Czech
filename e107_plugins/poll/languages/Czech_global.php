@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_POLL_NAME'          => "Anketa",
-    'LAN_PLUGIN_POLL_DESCRIPTION'   => "Anketový doplněk vám umožňuje definovat ankety v menu nebo v příspěvcích na fóru.",
+    'LAN_PLUGIN_POLL_DESCRIPTION'   => "Anketový plugin vám umožňuje definovat ankety v menu nebo v příspěvcích na fóru.",
 ];

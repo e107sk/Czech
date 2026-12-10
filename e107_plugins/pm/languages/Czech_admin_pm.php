@@ -24,7 +24,7 @@ define("ADLAN_PM_12", "Možnosti SZ");
 define("ADLAN_PM_13", "Konverze SZ");
 define("ADLAN_PM_14", "Omezení SZ");
 define("ADLAN_PM_15", "Přidat omezení SZ");
-define("ADLAN_PM_16", "Název doplňku");
+define("ADLAN_PM_16", "Název pluginu");
 define("ADLAN_PM_17", "Zobrazit novou SZ animaci");
 define("ADLAN_PM_18", "Zobrazit seznam uživatelů");
 define("ADLAN_PM_19", "Časový limit přečtené zprávy");

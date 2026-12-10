@@ -48,7 +48,7 @@ return [
     'MENLAN_43' => "Přednastavené menu aktivováno",
     'MENLAN_44' => "Parametry menu",
     'MENLAN_45' => "Parametry (dotaz formát):",
-    'MENLAN_46' => "[x] objekt nebyl nalezen. Zkuste znovu skenování adresáře doplňků v nabídce Nástroje > Databáze.",
+    'MENLAN_46' => "[x] objekt nebyl nalezen. Zkuste znovu skenování adresáře pluginů v nabídce Nástroje > Databáze.",
     'MENLAN_47' => "Žádné pole není nastaveno v",
     'MENLAN_48' => "Nelze načíst menu",
     'MENLAN_49' => "Vaše menu",

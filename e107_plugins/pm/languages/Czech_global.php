@@ -15,7 +15,7 @@
 
 return [
     'LAN_PLUGIN_PM_NAME' => "Soukromé zprávy (SZ)",
-    'LAN_PLUGIN_PM_DESCRIPTION' => "Tento doplněk plně umožní využívat, pro komunikaci mezi uživateli soukromé zprávy.",
+    'LAN_PLUGIN_PM_DESCRIPTION' => "Tento plugin plně umožní využívat, pro komunikaci mezi uživateli soukromé zprávy.",
     'LAN_PLUGIN_PM_URL_DEFAULT_LABEL' => "Výchozí",
     'LAN_PLUGIN_PM_URL_DEFAULT_DESCR' => "Výchozí",
     'LAN_PLUGIN_PM_INBOX' => "Příchozí",

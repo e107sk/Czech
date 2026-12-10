@@ -14,7 +14,7 @@
 */
 
 define("PAGE_NAME", "Statistiky");
-define("ADSTAT_L1", "Tento doplněk zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
+define("ADSTAT_L1", "Tento plugin zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
 define("ADSTAT_L2", "Statistiky byly úspěšně nainstalovány. Chcete-li převést vaše stávající statistiky na nový systém, <a href=''.e_PLUGIN.'log/update_routine.php'>klikněte sem pro spuštění aktualizace</a>.");
 define("ADSTAT_L3", "Zaznamenávané statistiky.");
 define("ADSTAT_L4", "Nemáte oprávnění zobrazit tuto stránku.");

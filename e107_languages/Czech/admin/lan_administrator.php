@@ -34,7 +34,7 @@ return [
     'ADMSLAN_58' => "Hlavní administrátor",
     'ADMSLAN_59' => "Odebrat status administrátora",
     'ADMSLAN_61' => "Administrátor smazán",
-    'ADMSLAN_62' => "Správa doplňků",
+    'ADMSLAN_62' => "Správa pluginů",
     'ADMSLAN_71' => "Zobrazit práva",
     'ADMSLAN_72' => "Administrátor ID: [x] jméno: [y] nové oprávnění:",
     'ADMSLAN_73' => "Administrátor ID: [x] jméno: [y]",

@@ -12,8 +12,8 @@
 +---------------------------------------------------------------+
 */
 
-define("ADSTAT_LAN_1", "Tento doplněk zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
-define("ADSTAT_LAN_2", "Doplněk Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva složky e107_plugins/log/logs na 777 (CHMOD 777)</b>");
+define("ADSTAT_LAN_1", "Tento plugin zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
+define("ADSTAT_LAN_2", "Plugin Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva složky e107_plugins/log/logs na 777 (CHMOD 777)</b>");
 define("ADSTAT_LAN_3", "Zaznamenávání statistik");
 define("ADSTAT_LAN_4", "Aktivovat statistiky");
 define("ADSTAT_LAN_5", "Druhy  statistik");

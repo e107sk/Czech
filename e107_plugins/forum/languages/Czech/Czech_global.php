@@ -13,7 +13,7 @@
 */
 return [
     'LAN_PLUGIN_FORUM_NAME' => "Fórum",
-    'LAN_PLUGIN_FORUM_DESC' => "Tento doplněk je plně funkční fórum pro e107.",
+    'LAN_PLUGIN_FORUM_DESC' => "Tento plugin je plně funkční fórum pro e107.",
     'LAN_PLUGIN_FORUM_POSTS' => "Příspěvky fóra",
     'LAN_PLUGIN_FORUM_ALLFORUMS' => "Všechna fóra",
     'LAN_PLUGIN_FORUM_LATESTPOSTS' => "Nejnovější příspěvky",

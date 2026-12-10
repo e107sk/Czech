@@ -14,6 +14,6 @@
 */
 
 define("LAN_PLUGIN_LOG_NAME", "Statistiky");
-define("LAN_PLUGIN_LOG_DESCRIPTION", "Tento doplněk zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
+define("LAN_PLUGIN_LOG_DESCRIPTION", "Tento plugin zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
 define("LAN_PLUGIN_LOG_CONFIGURE", "Nastavit zaznamenávání statistik");
 define("LAN_PLUGIN_LOG_LINK", "Návštěvnost");

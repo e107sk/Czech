@@ -14,7 +14,7 @@
 //define("ADLAN_PM", "Private Messenger");
 
 return [
-    'ADLAN_PM_1' => "Pro aktivaci jděte do menu administrace a zvolte soukromé zprávy do jedné z vašich menu oblastí. <br /><br />Jestliže potřebujete zkonvertovat zprávy z předchozí verze, jděte do hlavní konfigurační stránky pro tento doplněk a vyberte odkaz 'konvertovat'.",
+    'ADLAN_PM_1' => "Pro aktivaci jděte do menu administrace a zvolte soukromé zprávy do jedné z vašich menu oblastí. <br /><br />Jestliže potřebujete zkonvertovat zprávy z předchozí verze, jděte do hlavní konfigurační stránky pro tento plugin a vyberte odkaz 'konvertovat'.",
     'ADLAN_PM_3' => "Nastavení SZ nebylo nalezeno, přednastavené hodnoty použité",
     'ADLAN_PM_4' => "Možnosti byli aktualizované",
     'ADLAN_PM_5' => "Omezení pro vybranou třídu uživatelů už existuje",
@@ -28,7 +28,7 @@ return [
     'ADLAN_PM_13' => "Konverze SZ",
     'ADLAN_PM_14' => "Omezení SZ",
     'ADLAN_PM_15' => "Přidat omezení SZ",
-    'ADLAN_PM_16' => "Název doplňku",
+    'ADLAN_PM_16' => "Název pluginu",
     'ADLAN_PM_17' => "Zobrazit novou SZ animaci",
     'ADLAN_PM_18' => "Zobrazit seznam uživatelů",
     'ADLAN_PM_19' => "Časový limit přečtené zprávy",

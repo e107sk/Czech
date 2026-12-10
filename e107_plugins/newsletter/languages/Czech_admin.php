@@ -17,7 +17,7 @@
 //define("NLLAN_03", "Configure Newsletters");
 
 return [
-    'NLLAN_04' => "Doplněk Zpravodaj byl úspěšně nainstalován. Pro konfiguraci se vraťte na hlavní administrátorskou stránku a klikněte na odkaz \"Zpravodaj\".",
+    'NLLAN_04' => "Plugin Zpravodaj byl úspěšně nainstalován. Pro konfiguraci se vraťte na hlavní administrátorskou stránku a klikněte na odkaz \"Zpravodaj\".",
     'NLLAN_05' => "Dosud nebyly definovány žádné zpravodaje",
     'NLLAN_07' => "Odběratelé",
     'NLLAN_10' => "Existující zpravodaje",

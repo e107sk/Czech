@@ -16,7 +16,7 @@
 // This should contain the LANs used in the plugin.xml file. 
 
 return [
-    'LAN_PLUGIN__BLANK_NAME' => "Prázdný modul",
-    'LAN_PLUGIN__BLANK_DIZ' => "Prázdný doplněk, který vám pomůže s vývojem nového doplňku.",
+    'LAN_PLUGIN__BLANK_NAME' => "Prázdný plugin",
+    'LAN_PLUGIN__BLANK_DIZ' => "Prázdný plugin, který vám pomůže s vývojem nového pluginu.",
     'LAN_PLUGIN__BLANK_LINK' => "Prázdný odkaz",
 ];

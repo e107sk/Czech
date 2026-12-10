@@ -15,7 +15,7 @@
 
 return [
     'LAN_PLUGIN_FAQS_NAME' => "FAQ",
-    'LAN_PLUGIN_FAQS_DESCRIPTION' => "Jednoduchý doplněk pro přidání (FAQ) Často kladené otázky.",
+    'LAN_PLUGIN_FAQS_DESCRIPTION' => "Jednoduchý plugin pro přidání (FAQ) Často kladené otázky.",
     'LAN_PLUGIN_FAQS_FUNCTIONNAME' => "FAQ kategorie",
     'LAN_PLUGIN_FAQS_FRONT_NAME' => "FAQ (Často kladené otázky)",
     'LAN_PLUGIN_FAQS_SEARCH' => "FAQ vyhledávání",

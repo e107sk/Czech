@@ -52,7 +52,7 @@ return [
     'LAN_LOGINMENU_44' => "chybí název odkaz",
     'LAN_LOGINMENU_45' => "odkazy -",
     'LAN_LOGINMENU_45a' => "",
-    'LAN_LOGINMENU_45b' => "doplněk",
+    'LAN_LOGINMENU_45b' => "plugin",
     'LAN_LOGINMENU_46' => "naposledy otevřené položky -",
     'LAN_LOGINMENU_47' => "Přihlašovací menu - poslední plugin přírůstky",
     'LAN_LOGINMENU_48' => "Nastavení menu",
