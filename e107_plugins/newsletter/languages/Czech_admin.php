@@ -46,7 +46,7 @@ return [
     'NLLAN_47' => "Možnosti zpravodaje",
     'NLLAN_54' => "Odesílání",
     'NLLAN_56' => "Není k dispozici ID zpravodaje",
-    'NLLAN_62' => "Uživatel je zakázán! (nebo není plně zaregistrován)",
+    'NLLAN_62' => "Uživatel je zablokován! (nebo není plně zaregistrován)",
     'NLLAN_63' => "Celkový počet odběratelů",
     'NLLAN_64' => "Návrat na úvodní stránku zpravodaje",
     'NLLAN_65' => "Přehled předplatitelů zpravodaje ID",

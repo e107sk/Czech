@@ -22,7 +22,7 @@ return [
     'NT_LAN_LI_1' => "Uživatel přihlášen",
     'NT_LAN_LO_1' => "Uživatel odhlášen",
     'NT_LAN_LO_2' => " odhlášen z webu.",
-    'NT_LAN_FL_1' => "DoS Ban",
+    'NT_LAN_FL_1' => "Zablokování za zahlcování",
     'NT_LAN_FL_2' => "IP adresa zablokována pro pokus o DoS útok",
     'NT_LAN_SN_1' => "Novinka vložena",
     'NT_LAN_ML_1' => "Hromadný email byl úspěšně odeslán",

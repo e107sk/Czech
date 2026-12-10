@@ -24,7 +24,7 @@ return [
     // "CORE_LAN3" => "file attachment disabled", // obsolete, Not used in 0.8
     "CORE_LAN4" => "Prosím smažte install.php z vašeho serveru",
     "CORE_LAN5" => "Pokud to neuděláte, hrozí vaší stránce potencionální riziko!",
-    "CORE_LAN6" => "Ochrana proti DoS útokům na této stránce je zapnuta. Pokud budete pokračovat v zahlcování serveru, bude vám zakázán přístup a vaše IP bude blokována!",
+    "CORE_LAN6" => "Ochrana proti DoS útokům na této stránce je zapnuta. Pokud budete pokračovat v zahlcování serveru, bude vám zablokován přístup a vaše IP adresa bude zablokována!",
     "CORE_LAN7" => "Jádro systému se pokouší obnovit předvolby z automatické zálohy.",
     "CORE_LAN8" => "Chyba v předvolbách jádra",
     "CORE_LAN9" => "Jádro nelze obnovit ze zálohy. Provádění ukončeno.",

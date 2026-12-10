@@ -42,7 +42,7 @@ return [
     'LAN_ALT_18' => "Avatar pole",
     'LAN_ALT_19' => "Fotografie pole",
     'LAN_ALT_20' => "Připojit datum pole",
-    'LAN_ALT_21' => "Ban stav pole",
+    'LAN_ALT_21' => "Pole stavu zablokování",
     'LAN_ALT_22' => "Třídy členství pole",
     'LAN_ALT_24' => "Solná pole pro heslo",
     'LAN_ALT_25' => "(někdy v kombinaci s heslem pro zvýšení bezpečnosti)",

@@ -69,7 +69,7 @@ return [
     'RL_LAN_079' => "Změna jiných uživatelských nastavení",
     'RL_LAN_080' => "Rychlé vložení uživatele správcem",
     'RL_LAN_081' => "Odražený emaily",
-    'RL_LAN_082' => "Blokování uživatele",
+    'RL_LAN_082' => "Zablokování uživatelů",
     'RL_LAN_083' => "Odražený emaily resetovány",
     'RL_LAN_084' => "Dočasné účty",
     'RL_LAN_087' => "Detaily",

@@ -32,7 +32,7 @@ return [
     'LAN_CRON_04_3' => "Požadováno pouze v případě, že je povoleno restartování",
     'LAN_CRON_05_1' => "Záloha databáze",
     'LAN_CRON_05_2' => "Zálohujte systémovou databázi do",
-    'LAN_CRON_06_1' => "Zpracovat zákaz spouštění",
+    'LAN_CRON_06_1' => "Zpracovat obnovení zablokování",
     'LAN_CRON_6' => "Nelze importovat předvolby",
     'LAN_CRON_7' => "Nelze importovat nastavení času",
     'LAN_CRON_8' => "Nastavení importovaného času pro toto nastavení",
