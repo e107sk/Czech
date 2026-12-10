@@ -44,7 +44,7 @@ return [
     'LAN_USER_15' => "poslední návštěva",
     'LAN_USER_16' => "Aktuálně",
     'LAN_USER_18' => "IP adresa",
-    'LAN_USER_19' => "Zablokovaný",
+    'LAN_USER_19' => "Zablokování",
     'LAN_USER_20' => "Preference",
     'LAN_USER_21' => "Počet návštěv",
     'LAN_USER_22' => "Administrátor",
