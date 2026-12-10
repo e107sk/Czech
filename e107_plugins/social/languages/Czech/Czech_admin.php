@@ -31,7 +31,7 @@ return [
     'LAN_SOCIAL_ADMIN_16' => "Facebook menu",
     'LAN_SOCIAL_ADMIN_17' => "Twitter menu",
     'LAN_SOCIAL_ADMIN_18' => "Omezení",
-    'LAN_SOCIAL_ADMIN_19' => "Vzhled",
+    'LAN_SOCIAL_ADMIN_19' => "Téma",
     'LAN_SOCIAL_ADMIN_20' => "Akce",
     'LAN_SOCIAL_ADMIN_21' => "Text při načítání",
     'LAN_SOCIAL_ADMIN_22' => "Šířka",

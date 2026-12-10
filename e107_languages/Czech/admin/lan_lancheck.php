@@ -21,7 +21,7 @@ return [
     'LAN_CHECK_15' => "Byly nalezeny zakázané znaky před [x] nebo za [y]",
     'LAN_CHECK_16' => "Původní soubor",
     'LAN_CHECK_17' => "Při ukládání souboru došlo k chybě.",
-    'LAN_CHECK_18' => "Jazykové soubory ve standardním formátu nebyly pro tento plugin/vzhled nalezeny.",
+    'LAN_CHECK_18' => "Jazykové soubory ve standardním formátu nebyly pro tento plugin/téma nalezeny.",
     'LAN_CHECK_19' => "Byly nalezeny znaky nepatřící do kódování UTF-8!!",
     'LAN_CHECK_20' => "Vytvořit jazykový balíček",
     'LAN_CHECK_21' => "Ověřit znovu",

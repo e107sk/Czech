@@ -83,7 +83,7 @@ return [
     'NWSLAN_111' => "Zobrazit nadpis se souhrnným datem",
     'NWSLAN_112' => "Pokud je tato volba zaškrtnuta, nad novinkami zveřejněnými v nový den se zobrazí pole s datem, což pomáhá rozlišit novinky z různých dnů",
     'NWSLAN_113' => "Pro novinky použít nestandardní rozvržení",
-    'NWSLAN_114' => "Použít zvláštní rozvržení pro novinky, pokud jej váš vzhled podporuje.",
+    'NWSLAN_114' => "Použít zvláštní rozvržení pro novinky, pokud jej vaše téma podporuje.",
     'NWSLAN_115' => "Počet novinek k zobrazení v archivu",
     'NWSLAN_116' => "Pokud měníte počet novinek na stranu, pak nastavení nejprve uložte a až pak měňte tuto volbu. (0 znamená vypnuto)",
     'NWSLAN_117' => "Titulek pro archiv novinek",

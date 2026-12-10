@@ -57,7 +57,7 @@ return [
 // 'FORLAN_42' => "move down",
 // 'FORLAN_43' => "Preview / Forum Order",
     'FORLAN_44' => "Uzavřít tabulky",
-    'FORLAN_45' => "Zaškrtněte pro vykreslení fóra bez tabulky vzhledu",
+    'FORLAN_45' => "Zaškrtněte pro vykreslení fóra bez tabulky tématu",
 // 'FORLAN_46' => "Title displayed in caption if enclose tables is ticked",
     'FORLAN_47' => "Povolit upozornění emailem",
     'FORLAN_48' => "Povolit uživatelům možnost zasílání emailů, pokud někdo odpoví na jejich příspěvek",

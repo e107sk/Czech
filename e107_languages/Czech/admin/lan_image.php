@@ -87,7 +87,7 @@ return [
     'IMALAN_82' => "Text pro vodoznak",
     'IMALAN_83' => "Požadovaný text, který bude použit jako vodoznak",
     'IMALAN_84' => "Font pro vodoznak",
-    'IMALAN_85' => "Volitelný font pro vodoznak. Font nahrajte ve formátu .ttf do adresáře /fonts, který vytvořte ve složce vámi používaného vzhledu.",
+    'IMALAN_85' => "Volitelný font pro vodoznak. Font nahrajte ve formátu .ttf do adresáře /fonts, který vytvořte ve složce vámi používaného tématu.",
     'IMALAN_86' => "Velikost vodoznaku",
     'IMALAN_87' => "Velikost fontu zadejte v pt (typografický bod)",
     'IMALAN_88' => "Umístění vodoznaku",

@@ -56,7 +56,7 @@ return [
     'MENLAN_51' => "Toto rozložení neobsahuje žádné dynamické {MENU} oblasti.",
     'MENLAN_52' => "Obsahuje následující vlastní nabídky:",
     'MENLAN_53' => "Přejděte na vlastní menu",
-    'MENLAN_54' => "Rozvržení motivu",
+    'MENLAN_54' => "Rozvržení tématu",
     'MENLAN_55' => "Rozvržení menu",
     'MENLAN_56' => "Vlastní stránky",
     'MENLAN_57' => "Drag-and-Drop menu",

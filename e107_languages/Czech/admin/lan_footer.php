@@ -18,7 +18,7 @@ return [
     'FOOTLAN_2' => "Hlavní Admin",
     'FOOTLAN_3' => "Verze",
     'FOOTLAN_4' => "sestavení",
-    'FOOTLAN_5' => "Vzhled administrace",
+    'FOOTLAN_5' => "Téma administrace",
     'FOOTLAN_6' => "od",
     'FOOTLAN_7' => "Infoormace",
     'FOOTLAN_8' => "Datum instalace",

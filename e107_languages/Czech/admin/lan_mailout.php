@@ -126,7 +126,7 @@ return [
     'LAN_MAILOUT_124' => "IMAP",
     'LAN_MAILOUT_125' => "Pouze text",
     'LAN_MAILOUT_126' => "Text a HTML",
-    'LAN_MAILOUT_127' => "Vložit motiv",
+    'LAN_MAILOUT_127' => "Vložit téma",
     'LAN_MAILOUT_128' => "Chyba při odeslání",
     'LAN_MAILOUT_129' => "Datum ukončení platnosti",
     'LAN_MAILOUT_130' => "Datum vytvoření",

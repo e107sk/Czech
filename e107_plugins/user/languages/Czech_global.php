@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_USER_NAME' => "Uživatelské menu",
-    'LAN_PLUGIN_USER_DESC' => "Uživatelské menu pro volbu jazyka a vzhledu",
+    'LAN_PLUGIN_USER_DESC' => "Uživatelské menu pro volbu jazyka a tématu",
 ];
