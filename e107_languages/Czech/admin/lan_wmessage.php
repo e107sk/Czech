@@ -28,5 +28,5 @@ return [
     'WMLAN_07' => "Obejít standardní systém, aby použil {WMESSAGE} zkrácený kód:",
     'WMLAN_11' => "Uzavřeno s Carousel",
     'WMLAN_12' => "Nápověda uvítací zprávy",
-    'WMLAN_13' => "Tato stránka vám umožňuje nastavit zprávu, která se bude zobrazovat v horní části vaší první stránky po celou dobu, kdy je aktivována. Můžete nastavit jinou zprávu pro hosty, registrované / přihlášené uživatele a administrátory.",
+    'WMLAN_13' => "Tato stránka vám umožňuje nastavit zprávu, která se bude zobrazovat v horní části vaší první stránky po celou dobu, kdy je aktivována. Můžete nastavit jinou zprávu pro hosty, registrované / přihlášené členy a administrátory.",
 ];

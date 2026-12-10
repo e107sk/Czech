@@ -34,7 +34,7 @@ return [
     'EXTLAN_19' => "Následující údaj bude pro uživatele k vyplnění povinný.",
     'EXTLAN_20' => "Určuje, kterých uživatelů se toto pole bude týkat.",
     'EXTLAN_21' => "Ovlivňuje, kdo toto pole ve svém uživatelském nastavení uvidí.",
-    'EXTLAN_22' => "Ovlivňuje, kdo uvidí údaj na uživatelském profilu.<br />POZNÁMKA: Pokud údaj nastavíte na 'Pouze pro čtení', bude viditelný pouze pro administrátory a členy.",
+    'EXTLAN_22' => "Ovlivňuje, kdo uvidí údaj na uživatelském profilu.<br />POZNÁMKA: Pokud údaj nastavíte na 'Pouze pro čtení', bude viditelný pouze pro administrátory a samotného člena.",
     'EXTLAN_23' => "Přidat rozšiřující pole",
     'EXTLAN_24' => "Upravit rozšiřující pole",
     'EXTLAN_25' => "posunout dolů",

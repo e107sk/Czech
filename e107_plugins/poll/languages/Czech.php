@@ -35,7 +35,7 @@ return [
     'POLLAN_15' => "Povolit hlasování v této anketě",
     'POLLAN_16' => "Metoda uchovávání hlasu",
     'POLLAN_17' => "cookie",
-    'POLLAN_19' => "Uživatelské IČ (volit mohou jen členové)",
+    'POLLAN_19' => "ID uživatele (hlasovat mohou jen členové)",
     'POLLAN_28' => "Předešlé ankety",
     'POLLAN_31' => "hlasy",
     'POLLAN_40' => "Klikni sem k zobrazení výsledků",

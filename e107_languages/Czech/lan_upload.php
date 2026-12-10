@@ -34,7 +34,7 @@ return [
     'LAN_61' => "Vaše jméno:",
     'LAN_112' => "Email:",
     'LAN_144' => "Domovská stránka:",
-    'LAN_402' => "Nahrávání souborů je povoleno pouze registrovaným uživatelům.",
+    'LAN_402' => "Pro nahrání souborů na tento server musíte být registrovaným členem.",
     'LAN_404' => "Děkujeme. Váš soubor byl přijat a po prověření bude zveřejněn.",
     'LAN_406' => "Upozornění",
     'LAN_407' => "Ostatní soubory budou okamžitě smazány.",

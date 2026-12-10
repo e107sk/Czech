@@ -36,7 +36,7 @@ return [
     'COMLAN_106' => "Ke stažení",
     'COMLAN_145' => "Registrovaný:",
     'COMLAN_194' => "Host",
-    'COMLAN_195' => "Registrovaní uživatelé",
+    'COMLAN_195' => "Registrovaný člen",
     'COMLAN_310' => "Nelze odeslat příspěvek, vaše jméno se shoduje s jiným registrovaným. Pokud je vaše, přihlaste se prosím.",
     'COMLAN_312' => "Duplicitní příspěvek - nemohu odeslat.",
     'COMLAN_313' => "Umístění",

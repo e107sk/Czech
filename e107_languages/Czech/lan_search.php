@@ -14,7 +14,7 @@
 
 return [
     'PAGE_NAME' => "Vyhledávání",
-    'LAN_140' => "Uživatelé",
+    'LAN_140' => "Členové",
     'LAN_192' => "Všechny kategorie",
     'LAN_193' => "Kalendář akcí",
     'LAN_194' => "Všechny kategorie",

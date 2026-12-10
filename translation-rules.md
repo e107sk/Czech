@@ -3,12 +3,15 @@
 
 
 * Ban, banned = zablokovat, zablokovaný, zablokování; ban list = seznam blokovaných; unban = odblokovat. Ne zákaz, blokace, ban. „zakázat/zakázaný“ jen pro Disable.
+* Disabled = zakázáno; Bounced (e-mail) = nedoručitelný
 * directory, folder = adresář (adresáře, adresářů); ne složka. Adresář je mužského rodu: nový adresář, adresář není zapisovatelný. Výjimka: složka pošty v soukromých zprávách.
+* Member(s) = člen, členové; members only = pouze pro členy. User (účet) zůstává uživatel.
 * News, news item = novinka, novinky
 * Permission = oprávnění
 * Plugin = plugin (plugin, pluginu, pluginy, pluginů, pluginem); ne doplněk, modul, rozšíření. „modul“ zůstává jen tam, kde nejde o plugin e107 (např. PHP modul ldap). Názvy souborů, cesty, plugin.xml a klíče se nemění.
 * site, the site = web; často se vynechává
 * Sticky = připnutá (novinka)
+* User = uživatel (účet).
 * template = šablona (ne vzhled, ne téma)
 * Theme = téma (téma, tématu, témata, témat); ne vzhled, šablona, motiv. Téma je středního rodu: nové téma, vaše téma, tato témata, která…
 * upload (sloveso) = nahrát; upload (úkon) = nahrání; uploads, my uploads, this upload = nahrané soubory / nahraný soubor; uploaded = nahraný. Názvy jako upload_max_filesize se nemění.

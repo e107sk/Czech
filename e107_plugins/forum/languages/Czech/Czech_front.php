@@ -84,7 +84,7 @@ return [
     'LAN_FORUM_0050' => "Do těchto fór mají přístup neregistrovaní uživatelé, ale pozor, Vaše IP adresa bude zaznamenána pokud napíšete příspěvek.<br />Pro plný přístup do fóra je potřeba", // LAN_44 // FIXME <br />",
     'LAN_FORUM_0051' => "Registrace", // LAN_437",
     'LAN_FORUM_0052' => "a přihlášení.", // LAN_438",
-    'LAN_FORUM_0053' => "Do těchto fór mohou psát jen registrovaní a přihlášení uživatelé, prosím", // LAN_45",
+    'LAN_FORUM_0053' => "Do těchto fór mohou psát jen registrovaní a přihlášení členové, prosím", // LAN_45",
     'LAN_FORUM_0054' => "Tady", // LAN_438",
     'LAN_FORUM_0055' => "Přejděte na registrační stránku.", // LAN_440",
 
@@ -96,13 +96,13 @@ return [
 // FIXME LAN - check if this section (0059 - 0064) could use some LAN optimization
     'LAN_FORUM_0059' => "uživatel prohlížející toto téma", // LAN_415 / LAN_405 (vf)",
     'LAN_FORUM_0060' => "uživatelé prohlížející toto téma", //LAN_416 / LAN_406 (vf)",
-    'LAN_FORUM_0061' => "uživatel", // LAN_417 / LAN_407 (vf)",
-    'LAN_FORUM_0062' => "uživatelé", // LAN_419 / LAN_409 (vf)",
+    'LAN_FORUM_0061' => "člen", // LAN_417 / LAN_407 (vf)",
+    'LAN_FORUM_0062' => "členové", // LAN_419 / LAN_409 (vf)",
     'LAN_FORUM_0063' => "host", // LAN_418 / LAN_408 (vf)",
     'LAN_FORUM_0064' => "hosté", // LAN_420 / LAN_410 (vf)",
 
-    'LAN_FORUM_0065' => "Nejnovější uživatel:", // LAN_41",
-    'LAN_FORUM_0066' => "Registrovaní uživatelé:", // LAN_42",
+    'LAN_FORUM_0065' => "Nejnovější člen:", // LAN_41",
+    'LAN_FORUM_0066' => "Registrovaní členové:", // LAN_42",
 
     'LAN_FORUM_0067' => "Zatím žádná fóra, přijďte později.", // LAN_51",
     'LAN_FORUM_0068' => "V této sekci zatím nejsou žádná fóra, přijďte později.", // LAN_52",

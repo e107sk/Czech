@@ -13,10 +13,10 @@
 */
 
 return [
-    'PAGE_NAME' => "Pouze pro přihlášené",
+    'PAGE_NAME' => "Pouze pro členy",
     'LAN_MEMBERS_0' => "oblast s omezeným přístupem",
     'LAN_MEMBERS_1' => "Toto je oblast s omezeným přístupem.",
     'LAN_MEMBERS_2' => "Pro pokračování se prosím [log in]",
-    'LAN_MEMBERS_3' => "nebo se [register] jako nový uživatel.",
+    'LAN_MEMBERS_3' => "nebo se [register] jako člen.",
     'LAN_MEMBERS_4' => "Klikněte zde pro návrat na hlavní stránku",
 ];

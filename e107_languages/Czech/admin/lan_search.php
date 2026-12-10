@@ -15,7 +15,7 @@
 return [
     'SEALAN_1' => "Nastavení vyhledávání",
     'SEALAN_3' => "Vyhledávací metoda:",
-    'SEALAN_7' => "Registrovaní uživatelé",
+    'SEALAN_7' => "Registrovaní členové",
     'SEALAN_10' => "Zobrazovat hodnotu relevance:",
     'SEALAN_11' => "Povolit uživatelům výběr oblastí pro vyhledávání:",
     'SEALAN_12' => "Čas mezi jednotlivými vyhledáváními (max 5 minut):",

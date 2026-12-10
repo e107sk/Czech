@@ -19,7 +19,7 @@ return [
     'LAN_LOGIN_3' => "Chráněný server",
     'LAN_LOGIN_4' => "Pro pokračování prosím zadejte své přihlašovací údaje",
     'LAN_LOGIN_5' => "Klikněte zde pro zaregistrování.",
-    'LAN_LOGIN_6' => "V tuto chvílí nepřijímáme nové uživatele",
+    'LAN_LOGIN_6' => "V tuto chvílí nepřijímáme nové členy",
     'LAN_LOGIN_7' => "Zadejte viditelný kód",
     'LAN_LOGIN_8' => "Pamatovat si mě",
     'LAN_LOGIN_9' => "Přihlásit",
