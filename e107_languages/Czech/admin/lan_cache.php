@@ -18,7 +18,7 @@ return [
     'CACLAN_3' => "Nastavení mezipaměťi systému",
     'CACLAN_5' => "Vyprázdnit mezipaměť obsahu",
     'CACLAN_6' => "Mezipaměť vyprázdněna",
-    'CACLAN_10' => "Složka k ukládání vyrvnávací paměti není zapisovatelná. Prosím ujistěte se zda má složka CHMOD nastavený na hodnotu 0777",
+    'CACLAN_10' => "Adresář k ukládání vyrovnávací paměti není zapisovatelný. Prosím ujistěte se, zda má adresář CHMOD nastavený na hodnotu 0777",
     'CACLAN_11' => "Mezipaměť obsahu",
     'CACLAN_12' => "Mezipaměť systému",
     'CACLAN_13' => "Mezipaměť obsahu, obsahuje veškerý vykreslené stránky vašeho webu.",

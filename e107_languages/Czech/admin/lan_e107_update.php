@@ -52,7 +52,7 @@ return [
     'LAN_UPDATE_54' => "Chybí tabulka [y] - nelze přidat index [x]",
     'LAN_UPDATE_55' => "Popis",
     'LAN_UPDATE_56' => "Sytém aktualizován",
-    'LAN_UPDATE_57' => "Před pokračováním ručně odstraňte následující zastaralé složky z vašeho systému:",
+    'LAN_UPDATE_57' => "Před pokračováním ručně odstraňte následující zastaralé adresáře z vašeho systému:",
     'LAN_UPDATE_CAPTION_PLUGIN' => "Pluginy aktualizovány",
     'LAN_UPDATE_CAPTION_CORE' => "Jádro systému aktualizováno",
     'LAN_UPDATE_58' => "Důrazně se doporučuje spustit program [Průzkumník souborů] po dokončení všech aktualizací, aby bylo možné zjistit všechny zastaralé soubory, které je třeba odstranit.",

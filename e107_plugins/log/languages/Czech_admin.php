@@ -13,7 +13,7 @@
 */
 
 define("ADSTAT_LAN_1", "Tento plugin zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
-define("ADSTAT_LAN_2", "Plugin Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva složky e107_plugins/log/logs na 777 (CHMOD 777)</b>");
+define("ADSTAT_LAN_2", "Plugin Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva adresáře e107_plugins/log/logs na 777 (CHMOD 777)</b>");
 define("ADSTAT_LAN_3", "Zaznamenávání statistik");
 define("ADSTAT_LAN_4", "Aktivovat statistiky");
 define("ADSTAT_LAN_5", "Druhy  statistik");
@@ -43,7 +43,7 @@ define("ADSTAT_LAN_31", "Odebrat vybrané stránky");
 define("ADSTAT_LAN_32", "Stránka vyčištěna");
 define("ADSTAT_LAN_35", "Zobrazit statitiku kompatibilni prohlížeči");
 define("ADSTAT_LAN_36", "Export dat");
-define("ADSTAT_LAN_38", "Přístupová práva ke složce e107_plugins/log/logs musí být nastavena na CHMOD 777.");
+define("ADSTAT_LAN_38", "Přístupová práva k adresáři e107_plugins/log/logs musí být nastavena na CHMOD 777.");
 define("ADSTAT_LAN_39", "Funkce sledování statistiky");
 define("ADSTAT_LAN_40", "Exportovat data");
 define("ADSTAT_LAN_41", "Výběr data");

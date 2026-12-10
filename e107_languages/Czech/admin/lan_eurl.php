@@ -52,7 +52,7 @@ return [
     'LAN_EURL_SETTINGS_SEFTRTYPE_PLUSL' => "plus+oddělovača+malá+písmena",
     'LAN_EURL_SETTINGS_SEFTRTYPE_PLUSC' => "Plus+Oddělovač+První+Písmeno+Velké",
     'LAN_EURL_SETTINGS_SEFTRTYPE_PLUS' => "Plus+oddělovač+žádná+změna",
-    'LAN_EURL_MODREWR_DESCR' => "Odstraní název souboru vstupního skriptu (index.php/) z vašich adres URL. Budete potřebovat mod_rewrite nainstalovaný a spuštěný na vašem serveru (Apache Web Server). Po povolení tohoto nastavení přejděte do kořenové složky vašeho webu, přejmenujte htaccess.txt na .htaccess a modifikujte <em>&quot;RewriteBase&quot;</em>  direktivu, pokud je to nutné.",
+    'LAN_EURL_MODREWR_DESCR' => "Odstraní název souboru vstupního skriptu (index.php/) z vašich adres URL. Budete potřebovat mod_rewrite nainstalovaný a spuštěný na vašem serveru (Apache Web Server). Po povolení tohoto nastavení přejděte do kořenového adresáře vašeho webu, přejmenujte htaccess.txt na .htaccess a modifikujte <em>&quot;RewriteBase&quot;</em>  direktivu, pokud je to nutné.",
     'LAN_EURL_MENU' => "URL webu",
     'LAN_EURL_MENU_CONFIG' => "URL profily",
     'LAN_EURL_MENU_ALIASES' => "Aliasy",

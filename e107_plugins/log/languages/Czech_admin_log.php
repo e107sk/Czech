@@ -11,7 +11,7 @@
 */
 
 define("ADSTAT_L1", "Tento plugin zaznamenává všechny návštěvy vašich stránek a vytváží detailní seznam statistik na základě získaných dat.");
-define("ADSTAT_L2", "Plugin Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva složky e107_plugins/log/logs na 777 (CHMOD 777)</b>");
+define("ADSTAT_L2", "Plugin Statistiky byl úspěšně nainstalován. Pro aktivování běžte do nastavení a klikněte na aktivovat.<br /><b>musíte nastavit práva adresáře e107_plugins/log/logs na 777 (CHMOD 777)</b>");
 define("ADSTAT_L3", "Zaznamenávání statistik");
 define("ADSTAT_L4", "Aktivovat statistiky");
 define("ADSTAT_L5", "Druhy  statistik");
@@ -41,7 +41,7 @@ define("ADSTAT_L31", "Odebrat vybrané stránky");
 define("ADSTAT_L32", "Stránka vyčištěna");
 define("ADSTAT_L35", "Zobrazit statitiku kompatibilni prohlížeči");
 define("ADSTAT_L36", "Export dat");
-define("ADSTAT_L38", "Přístupová práva ke složce e107_plugins/log/logs musí být nastavena na CHMOD 777.");
+define("ADSTAT_L38", "Přístupová práva k adresáři e107_plugins/log/logs musí být nastavena na CHMOD 777.");
 define("ADSTAT_L39", "Funkce zápisu statistik");
 define("ADSTAT_L40", "Export data protokolu");
 define("ADSTAT_L41", "Výběr data");

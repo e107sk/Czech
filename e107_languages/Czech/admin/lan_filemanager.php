@@ -36,7 +36,7 @@ return [
     'FMLAN_22' => "Nahrát",
     'FMLAN_29' => "Cesta",
     'FMLAN_30' => "O úroveň výš",
-    'FMLAN_31' => "složka",
+    'FMLAN_31' => "adresář",
     'FMLAN_32' => "Výběr adresáře",
     'FMLAN_34' => "Výběr adresáře",
     'FMLAN_35' => "Adresář souborů",

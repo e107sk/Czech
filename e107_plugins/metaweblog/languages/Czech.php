@@ -29,7 +29,7 @@ define("XMLRPC_HELP_021", "Bez ohledu na pluginu není výstup");
 define("XMLRPC_HELP_030", "Typ zprávy vykreslení");
 define("XMLRPC_HELP_031", "Důležité! Výchozí zpráva vykreslení typ");
 define("XMLRPC_HELP_040", "Adresář pro nahrané soubory");
-define("XMLRPC_HELP_041", "Je to vždycky složka ve e107_files!");
+define("XMLRPC_HELP_041", "Je to vždy adresář v e107_files!");
 define("XMLRPC_HELP_050", "Blog ID pro klienta");
 define("XMLRPC_HELP_051", "Blog Id XMLRPC klienta (libovolný řetězec, který chcete)");
 define("XMLRPC_HELP_060", "Název blogu pro klienta");

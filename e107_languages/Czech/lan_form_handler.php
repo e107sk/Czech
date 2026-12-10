@@ -20,7 +20,7 @@ return [
     'LAN_EFORM_003' => "NEBO",
     'LAN_EFORM_004' => "Vyberte tento avatar",
     'LAN_EFORM_005' => "Žádné avatary nejsou k dispozici",
-    'LAN_EFORM_006' => "Upozornění pouze pro administratory: [br]Složka [b][x][/b] je prázdná.[br]Nahrajte některé výchozí avatary do této složky, aby si je uživatelé mohli vybrat.",
+    'LAN_EFORM_006' => "Upozornění pouze pro administratory: [br]Adresář [b][x][/b] je prázdný.[br]Nahrajte některé výchozí avatary do tohoto adresáře, aby si je uživatelé mohli vybrat.",
     'LAN_EFORM_007' => "Správce médií",
     'LAN_EFORM_008' => "Výběr sloupců pro zobrazení",
     'LAN_EFORM_009' => "Zobrazit sloupců",

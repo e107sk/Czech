@@ -115,7 +115,7 @@ return [
     'DOWLAN_149' => "URL adresa",
     'DOWLAN_151' => "Možnost oznámení nefuknčního souboru ke stažení",
     'DOWLAN_152' => "Nemohu přesunout soubor",
-    'DOWLAN_153' => "Přesunout soubor do složky",
+    'DOWLAN_153' => "Přesunout soubor do adresáře",
     'DOWLAN_154' => "při použití zrcadla, zvolte jak má být zobrazeno",
     'DOWLAN_155' => "Typ zobrazení zrcadla:",
     'DOWLAN_156' => "ukázat seznam zrcadel, umožní vybrat uživateli",

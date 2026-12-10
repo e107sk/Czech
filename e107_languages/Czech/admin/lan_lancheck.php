@@ -45,7 +45,7 @@ return [
     'LANG_LAN_116' => "Ověřte své jazykové soubory ('Ověřte') a zkuste to znovu.",
     'LANG_LAN_117' => "Před přidáním jazykového balíčku byste měli odstranit zbývající chyby.",
     'LANG_LAN_119' => "Zkontrolujte, zda hodnoty CORE_LC a CORE_LC2 obsahují hodnoty  [x] a zkuste to znovu.",
-    'LANG_LAN_120' => "Ujistěte se, že používáte výchozí názvy složek v e107_config.php (např. e107_languages/, e107_plugins/ atd.) a zkuste to znovu.",
+    'LANG_LAN_120' => "Ujistěte se, že používáte výchozí názvy adresářů v e107_config.php (např. e107_languages/, e107_plugins/ atd.) a zkuste to znovu.",
     'LANG_LAN_156' => "Chybějící soubory: [x]",
     'LANG_LAN_157' => "Chybějící nebo neplatné fráze: [x]",
     'LANG_LAN_158' => "Soubory s BOM nebo nepovolenými znaky: [x]",
