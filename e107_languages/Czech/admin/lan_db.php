@@ -74,7 +74,7 @@ return [
     'DBLAN_69' => "Zálohovací stránka",
     'DBLAN_70' => "Tím vytvoříte databázový výpis a zazálohovanou zálohu všech pluginů typu non-core, tématu webu, mediálních souborů a systémových protokolů",
     'DBLAN_71' => "Prosím čekejte...",
-    'DBLAN_72' => "Adresáře a soubory byly aktualizovány",
+    'DBLAN_72' => "Oprávnění adresářů a souborů byla aktualizována",
     'DBLAN_73' => "Oprava oprávnění k souborům a adresářům",
     'DBLAN_74' => "Připojení k serveru",
     'DBLAN_75' => "Vytvoření databáze",
