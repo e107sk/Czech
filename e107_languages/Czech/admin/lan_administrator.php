@@ -24,7 +24,7 @@ return [
     'ADMSLAN_13' => "Současní administrátoři",
     'ADMSLAN_16' => "Jméno administrátora",
     'ADMSLAN_18' => "Práva",
-    'ADMSLAN_21' => "Změnit pravomoci správců",
+    'ADMSLAN_21' => "Změnit oprávnění administrátorů",
     'ADMSLAN_25' => "Nahrát / spravovat soubory",
     'ADMSLAN_27' => "Zkontrolovat kategorie odkazů",
     'ADMSLAN_41' => "Vytvořit / upravit vlastní menu",

@@ -20,7 +20,7 @@ return [
     'CM_L6' => "Přípona pro příliš dlouhé komentáře?",
     'CM_L7' => "Zobrazit původní titulek v menu?",
     'CM_L8' => "Konfigurace menu nových komentářů",
-    'CM_L11' => "v",
+    'CM_L11' => "dne",
     'CM_L12' => "Re:",
     'CM_L13' => "Napsal",
 ];

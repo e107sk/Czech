@@ -91,7 +91,7 @@ return [
     'LAN_SEARCH_65' => "Ke stažení",
     'LAN_SEARCH_66' => "Datum přidání",
     'LAN_SEARCH_67' => "Detail všech stahování",
-    'LAN_SEARCH_69' => "Shodnost",
+    'LAN_SEARCH_69' => "Relevance",
     'LAN_SEARCH_70' => "Zasláno ke stažení",
     'LAN_SEARCH_71' => "Zasláno jako odpověď k novince",
     'LAN_SEARCH_72' => "podpis",

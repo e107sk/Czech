@@ -20,5 +20,5 @@ return [
     'UDALAN_4' => "Jméno",
     'UDALAN_6' => "Potvrzení hesla",
     'UDALAN_7' => "Změnit heslo",
-    'UDALAN_8' => "Změna hesla pro",
+    'UDALAN_8' => "Heslo aktualizováno pro",
 ];

@@ -49,8 +49,8 @@ return [
     'LAN_LW_HELP_11' => "To je velká a malá písmena. Pro mapování více slov na stejné odkazy a popisy je oddělte čárkami (bez mezer)",
     'LAN_LW_HELP_12' => "Zde definujte odkaz, na který lze kliknout. Pokud jde o externí odkaz, MUSÍ začínat řetězcem  'http(s)://'. Pokud je to odkaz na tomto webu, lze použít normální {e_XXX} konstanty.",
     'LAN_LW_HELP_13' => "Definuje, které možnosti jsou aktivní.",
-    'LAN_LW_HELP_14' => "Definuje text, který se má zobrazit, když uživatele přejede nad slovem.",
-    'LAN_LW_HELP_15' => "Maximální množství stejných klíčových slov. Musí to být kladné číslo. Používá se, když je stejné slovo nalezeno v textu několikrát.",
+    'LAN_LW_HELP_14' => "Definuje text, který se zobrazí, když uživatel přejede myší nad slovem.",
+    'LAN_LW_HELP_15' => "Maximální počet stejných slovních odkazů. Musí to být kladné číslo. Používá se, když se stejné slovo v textu nachází vícekrát.",
     'LAN_LW_HELP_16' => "Toto definuje volitelné číselné ID, které se použije při zpracování Ajaxu. Musí to být kladné číslo.",
     'LAN_LW_HELP_17' => "Po zapnutí se odkaz otevře na nové kartě / okně prohlížeče",
     'LAN_LW_HELP_01' => "<b>Oblasti, kde zapnout</b><br />

@@ -32,7 +32,7 @@ return [
     'LAN_NEWS_19' => "Nyní",
     'LAN_NEWS_23' => "Kategorie novinek",
     'LAN_NEWS_24' => "Vytvořit z této novinky PDF",
-    'LAN_NEWS_31' => "Přišpedlit novinku",
+    'LAN_NEWS_31' => "Připnutá novinka",
     'LAN_NEWS_82' => "Novinky - Kategorie",
     'LAN_NEWS_83' => "V tuto chvíli nejsou žádné novinky - vraťte se prosím později.",
     'LAN_NEWS_84' => "Zpět na přehled novinek",

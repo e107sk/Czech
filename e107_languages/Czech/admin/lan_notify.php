@@ -29,7 +29,7 @@ return [
     'NU_LAN_8' => "Někdo se podíval na profil",
     'NU_LAN_9' => "Pokud někdo upravil váš profil",
     'NS_LAN_1' => "Bezpečnostní události",
-    'NS_LAN_2' => "Zablokování IP pro zahlcování stránek",
+    'NS_LAN_2' => "IP zakázána za zahlcování webu",
     'NS_LAN_3' => "IP blokována pro několik neúspěšných pokusů o přihlášení",
     'NN_LAN_1' => "Události novinek",
     'NN_LAN_2' => "Zaslání novinky uživatelem",

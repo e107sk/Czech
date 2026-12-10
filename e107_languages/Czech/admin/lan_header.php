@@ -16,7 +16,7 @@
 return [
     'LAN_HEADER_01' => "Administrace",
     'LAN_HEADER_02' => "Váš server neumožňuje nahrávání souborů pomocí HTTP, takže uživatelé nebudou moci nahrávat avatary/soubory atd. Chcete-li to napravit, nastavte v souboru php.ini hodnotu file_uploads na On a restartujte server. Pokud nemáte přístup k souboru php.ini, kontaktujte své hostitele.",
-    'LAN_HEADER_03' => "Váš server běží s omezením basedir. To znemožní použití libovolného souboru mimo domovský adresář a jako takový by mohl ovlivnit určité skripty, jako je filemanager.",
+    'LAN_HEADER_03' => "Váš server běží se zapnutým omezením basedir. To znemožňuje použití souborů mimo váš domovský adresář, a proto to může ovlivnit některé skripty, například správce souborů.",
     'LAN_HEADER_04' => "Administrační oblast",
     'LAN_HEADER_05' => "jazyk zobrazený v administrátorské oblasti",
     'LAN_HEADER_06' => "Informace o doplňcích",

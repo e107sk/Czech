@@ -32,7 +32,7 @@ return [
     'LAN_CHECK_28' => "Identické",
     'LAN_CHECK_29' => "Identický řetězec (pouze varování)",
     'LAN_CHECK_30' => "Chybějící BB kódy",
-    'LAN_CHECK_31' => "Chybí znak [ nebo znaky ]",
+    'LAN_CHECK_31' => "Chybí znak [ a/nebo ]",
     'LAN_CHECK_32' => "Chybí tagy HTML",
     'LANG_LAN_23' => "Vytvořit jazykový balíček z překladem (zip)",
     'LANG_LAN_30' => "Datum uvolnění",

@@ -15,10 +15,10 @@
 //define("RL_LAN_001", "System Logs");
 
 return [
-    'RL_LAN_002' => "Nepřetržitý protokol",
+    'RL_LAN_002' => "Průběžný protokol",
     'RL_LAN_005' => "Konfigurace / Zobrazení systémových záznamů",
-    'RL_LAN_008' => "Nepřetržitý protokol je aktivní:",
-    'RL_LAN_009' => "Nepřetržitá historie protokolu ve dnech",
+    'RL_LAN_008' => "Průběžný protokol je aktivní:",
+    'RL_LAN_009' => "Délka historie průběžného protokolu ve dnech",
     'RL_LAN_012' => "Filtrovat záznamy",
     'RL_LAN_013' => "Datum zahájení / čas",
     'RL_LAN_014' => "Datum ukončení / čas",

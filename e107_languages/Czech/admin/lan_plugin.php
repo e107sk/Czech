@@ -125,7 +125,7 @@ return [
     'EPL_ADLAN_115' => "Krok 2",
     'EPL_ADLAN_116' => "Textová kolonka",
     'EPL_ADLAN_117' => "Textová kolonka (číslo)",
-    'EPL_ADLAN_118' => "Textová kolonka (url adresa)",
+    'EPL_ADLAN_118' => "Textová kolonka (url)",
     'EPL_ADLAN_119' => "Textová oblast",
     'EPL_ADLAN_120' => "Bohatá textová oblast",
     'EPL_ADLAN_121' => "Pravda/Nepravda",

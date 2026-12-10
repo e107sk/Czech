@@ -76,7 +76,7 @@ return [
     'LAN_SIGNUP_74' => "Váš účet je nyní aktivován, prosím",
     'LAN_SIGNUP_75' => "Registrace aktivována",
     'LAN_SIGNUP_76' => "Děkujeme! Nyní jste registrovaným členem",
-    'LAN_SIGNUP_77' => "Tento web respektuje pravidla COPPA (ochrana dítěte : The Children's Online Privacy Protection Act), a proto nepřijímá registrace dětí mladších 13 let bez písemného souhlasu rodičů nebo jejich zákonných zástupců. Pro více informací si přečtěte platnou legislativu COPPA a zjistěte platnou legislativu státu, kde hodláte web provozovat.",
+    'LAN_SIGNUP_77' => "Tento web dodržuje zákon COPPA (The Children's Online Privacy Protection Act) z roku 1998, a proto nemůže přijímat registrace uživatelů mladších 13 let bez písemného souhlasu rodiče nebo zákonného zástupce. Více informací najdete v znění zákona",
     'LAN_SIGNUP_78' => "Registrace",
     'LAN_SIGNUP_79' => "Zaregistrujte se",
     'LAN_SIGNUP_80' => "Níže prosím vyplňte požadované údaje.",

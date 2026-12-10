@@ -32,7 +32,7 @@ return [
     'CHATBOX_L18' => "Zpráva upravena",
     'CHATBOX_L19' => "Můžete psát pouze jednou za [x] vteřin",
     'CHATBOX_L20' => "Chatbox (všechny příspěvky)",
-    'CHATBOX_L22' => "v",
+    'CHATBOX_L22' => "dne",
     'CHATBOX_L24' => "Nemáte potřebná práva pro zobrazení této stránky.",
     'CHATBOX_L25' => "[ příspěvek byl zablokován administrátorem ]",
     'LAN_CHATBOX_100' => "Sem napište svou zprávu",

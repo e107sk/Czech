@@ -74,7 +74,7 @@ return [
     'LAN_PM_61' => "Bez předmětu",
     'LAN_PM_62' => "Soubor: [{FILENAME}] překračuje omezení velikosti - nepřipojené",
     'LAN_PM_63' => "třída:",
-    'LAN_PM_64' => "CHYBA: Nemáte od administrátora webu povolení k využití soukromých zpráv",
+    'LAN_PM_64' => "CHYBA: Nemáte oprávnění blokovat zprávy od administrátorů.",
     'LAN_PM_65' => "CHYBA: Není nic k odeslání",
     'LAN_PM_66' => "Blokovaní odesílatelé",
     'LAN_PM_67' => "Žádní blokovaní uživatelé",

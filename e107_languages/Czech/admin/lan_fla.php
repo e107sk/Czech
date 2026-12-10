@@ -21,7 +21,7 @@ return [
     'FLALAN_5' => "blokované IP adresy",
     'FLALAN_7' => "Data",
     'FLALAN_8' => "IP adresa / host",
-    'FLALAN_10' => "Smazat / Blokovat zaškrtnuté položky",
+    'FLALAN_10' => "Smazat / Zakázat zaškrtnuté položky",
     'FLALAN_15' => "Následující IP adresy byly zablokované automaticky - uživatel provedl více než 10 neplatných pokusů o přihlášení",
     'FLALAN_16' => "Vymazat seznam automatických blokací",
     'FLALAN_17' => "Seznam adres zablokovaných automaticky byl smazán.",

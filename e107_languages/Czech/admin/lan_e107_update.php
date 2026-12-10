@@ -32,7 +32,7 @@ return [
     'LAN_UPDATE_23' => "Aktualizovat položky menu:",
     'LAN_UPDATE_24' => "Odstranění neplatných polí tabulek:",
     'LAN_UPDATE_25' => "Odstranění starých tabulek:",
-    'LAN_UPDATE_26' => "Rozšiřování polí IP adres:",
+    'LAN_UPDATE_26' => "Rozšíření pole IP adresy:",
     'LAN_UPDATE_27' => "Přidání tabulek:",
     'LAN_UPDATE_28' => " [x] uložených e-mailů přesunuto",
     'LAN_UPDATE_29' => "V závislosti na konkrétní konfiguraci může být zapotřebí spustit proces aktualizace několikrát.",

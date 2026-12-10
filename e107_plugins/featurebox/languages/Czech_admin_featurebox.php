@@ -33,7 +33,7 @@ return [
     'FBLAN_13' => "Náhodně měněné texty",
     'FBLAN_14' => "Zobrazit pouze tento text",
     'FBLAN_22' => "Nastavení vzhledu",
-    'FBLAN_23' => "Podle šablony stránky",
+    'FBLAN_23' => "V boxu tématu",
     'FBLAN_24' => "Jednoduchý text",
     'FBLAN_25' => "K šabloně [x] nejsou přiřazeny žádné položky seznamu.",
     'FBLAN_26' => "Obrázek / Video",

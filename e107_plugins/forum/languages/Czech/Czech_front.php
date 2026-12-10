@@ -88,7 +88,7 @@ return [
     'LAN_FORUM_0054' => "Tady", // LAN_438",
     'LAN_FORUM_0055' => "Přejděte na registrační stránku.", // LAN_440",
 
-    'LAN_FORUM_0056' => "Omezený přístup", // LAN_405",
+    'LAN_FORUM_0056' => "Pouze pro čtení", // LAN_405",
 
     'LAN_FORUM_0057' => "Označit všechny příspěvky jako přečtené", // LAN_199",
     'LAN_FORUM_0058' => "Zobrazit nové příspěvky", // LAN_421",
