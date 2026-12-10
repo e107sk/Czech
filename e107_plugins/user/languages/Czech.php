@@ -20,10 +20,10 @@ return [
     'LAN_UMENU_THEME_1' => "Nastavit téma",
     'LAN_UMENU_THEME_2' => "Zvolte téma",
     'LAN_UMENU_THEME_3' => "uživatelé:",
-    'LAN_UMENU_THEME_4' => "Povolit tyto témata, které si mohou uživatelé vybrat",
+    'LAN_UMENU_THEME_4' => "Povolit tato témata, která si mohou uživatelé vybrat",
     'LAN_UMENU_THEME_5' => "Aktualizovat",
     'LAN_UMENU_THEME_6' => "Témata, která jsou k dispozici pro uživatele",
     'LAN_UMENU_THEME_7' => "Třída, která může vybrat témata",
-    'LAN_UMENU_THEME_8' => "Povolené témata:",
+    'LAN_UMENU_THEME_8' => "Povolená témata:",
     'LAN_UMENU_THEME_9' => "Třída uživatelů, která si může vybrat téma stránek:",
 ];

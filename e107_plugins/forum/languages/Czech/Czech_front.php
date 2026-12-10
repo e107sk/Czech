@@ -108,7 +108,7 @@ return [
     'LAN_FORUM_0068' => "V této sekci zatím nejsou žádná fóra, přijďte později.", // LAN_52",
     'LAN_FORUM_0069' => "Pod-fóra", // FORLAN_444",
 
-    'LAN_FORUM_0070' => "Zrušit sledování téma", // LAN_392",
+    'LAN_FORUM_0070' => "Zrušit sledování tématu", // LAN_392",
 //'LAN_FORUM_0071' => "Forum Rules", // LAN_433
     'LAN_FORUM_0072' => "Nejsou definována žádná pravidla.", // FORLAN_441",
     'LAN_FORUM_0073' => "Sledovaných témat", // LAN_397",

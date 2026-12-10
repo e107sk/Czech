@@ -245,7 +245,7 @@ return [
     'LAN_MAILOUT_252' => "Provádí různé kontroly konzistence dat, opravuje počítání, smaže dočasná data",
     'LAN_MAILOUT_253' => "Nebyli nalezeni příjemci - zkontrolujte poškození databáze",
     'LAN_MAILOUT_254' => "Zobrazit šablony e-mailu",
-    'LAN_MAILOUT_255' => "Template Email, ID:",
+    'LAN_MAILOUT_255' => "E-mail ze šablony, ID:",
     'LAN_MAILOUT_256' => "Zpět",
     'LAN_MAILOUT_257' => "Generovaná šablona",
     'LAN_MAILOUT_259' => "V předvolbách nejsou vybrány žádné „zdroje e-mailové adresy“",

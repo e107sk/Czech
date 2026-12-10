@@ -72,7 +72,7 @@ return [
     'FORLAN_57' => "Příspěvků na stránku",
     'FORLAN_58' => "Počet příspěvků zobrazených na jedné stránce",
 //'FORLAN_59' => "Prune",
-    'FORLAN_60' => "Tato možnost promaže všechny témata, ve kterých nebyla odeslána odpověď po zadaný počet dnů. <br /><b>Prosím, používejte s rozmyslem!</b>",
+    'FORLAN_60' => "Tato možnost promaže všechna témata, ve kterých nebyla odeslána odpověď po zadaný počet dnů. <br /><b>Prosím, používejte s rozmyslem!</b>",
 //'FORLAN_61' => "Update Options",
 // 'FORLAN_62' => "Forum Options",
     'FORLAN_63' => "Hodnosti",
@@ -211,7 +211,7 @@ return [
     'FORLAN_183' => "(Toto nefunguje, pokud je vybrána možnost 'všechna fóra', protože by to vygenerovalo příliš dotazů najednou)",
 
     'FORLAN_184' => "Oprávnění vytvořit téma fóra",
-    'FORLAN_185' => "Označuje, kdo může vytvářet nové témata fóra",
+    'FORLAN_185' => "Označuje, kdo může vytvářet nová témata fóra",
 
     'FORLAN_186' => "Počet témat na stránku",
     'FORLAN_187' => "Počet témat zobrazených na jedné stránce",
