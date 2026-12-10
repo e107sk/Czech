@@ -321,7 +321,7 @@ return [
     'LAN_FORUM_8001' => "Nový příspěvek byl vytvořen [x] pod tématem [y] v [z].",
     'LAN_FORUM_8002' => "Klepnutím na následující odkaz zobrazíte celý příspěvek ...",
     'LAN_FORUM_8003' => "E-mailová upozornění pro toto téma jsou nyní zapnuta.",
-    'LAN_FORUM_8004' => "E-mailové upozornění pro toto téma jsou nyní vypnuty.",
+    'LAN_FORUM_8004' => "E-mailová upozornění pro toto téma jsou nyní vypnuta.",
     'LAN_FORUM_8005' => "Nyní sledujete toto téma.",
     'LAN_FORUM_8006' => "Již toto téma nesledujete.",
 

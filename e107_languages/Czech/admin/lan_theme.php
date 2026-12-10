@@ -66,7 +66,7 @@ return [
     'TPVLAN_55' => "Výchozí",
     'TPVLAN_56' => "Použito",
     'TPVLAN_57' => "Kompatibilita",
-    'TPVLAN_58' => "Toto téma je dodáváno s předinstalovaným obsahem (např. stránky a menu), který mohou být použity na vašich webových stránkách.",
+    'TPVLAN_58' => "Toto téma je dodáváno s předinstalovaným obsahem (např. stránky a menu), který může být použit na vašich webových stránkách.",
     'TPVLAN_59' => "Mějte na paměti, že přednastavený obsah [b]přepíše[/b] váš aktuální obsah stránek s následujícími",
     'TPVLAN_60' => "[x] záznamů v tabulce [y]",
     'TPVLAN_61' => "Chcete [b]nahradit[/b] aktuální obsah na stránkách, přednastaveným obsahem dodávaným se tématem?",
