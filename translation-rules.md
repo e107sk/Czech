@@ -2,6 +2,7 @@
 * e-mail se spojovníkem ve všech tvarech: e-mail, e-mailu, v e-mailu, e-maily, e-mailová adresa, na začátku věty E-mail. Nikdy ne v klíčích (LAN_EMAIL), placeholderech ({EMAIL}, [email]), HTML (type="email", mailto:), e-mailových adresách ani v anglickém textu odkazu.
 
 
+* Ban, banned = zablokovat, zablokovaný, zablokování; ban list = seznam blokovaných; unban = odblokovat. Ne zákaz, blokace, ban. „zakázat/zakázaný“ jen pro Disable.
 * directory, folder = adresář (adresáře, adresářů); ne složka. Adresář je mužského rodu: nový adresář, adresář není zapisovatelný. Výjimka: složka pošty v soukromých zprávách.
 * News, news item = novinka, novinky
 * Permission = oprávnění
