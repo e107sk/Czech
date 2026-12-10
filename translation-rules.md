@@ -2,6 +2,7 @@
 * e-mail se spojovníkem ve všech tvarech: e-mail, e-mailu, v e-mailu, e-maily, e-mailová adresa, na začátku věty E-mail. Nikdy ne v klíčích (LAN_EMAIL), placeholderech ({EMAIL}, [email]), HTML (type="email", mailto:), e-mailových adresách ani v anglickém textu odkazu.
 
 
+* directory, folder = adresář (adresáře, adresářů); ne složka. Adresář je mužského rodu: nový adresář, adresář není zapisovatelný. Výjimka: složka pošty v soukromých zprávách.
 * News, news item = novinka, novinky
 * Permission = oprávnění
 * Plugin = plugin (plugin, pluginu, pluginy, pluginů, pluginem); ne doplněk, modul, rozšíření. „modul“ zůstává jen tam, kde nejde o plugin e107 (např. PHP modul ldap). Názvy souborů, cesty, plugin.xml a klíče se nemění.
