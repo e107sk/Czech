@@ -55,7 +55,7 @@ return [
     'LINKLAN_9' => "Kategorie downloadů",
     'LINKLAN_10' => "Krátké kódy tématu",
     'LAN_LINKS_PRESET' => "Předdefinovaný odkaz",
-    'LAN_LINKS_PRESET_HELP' => "Vyplní URL adresu, název a uživatelskou třídu pro odkaz, který e107 umí sestavit. Kterýkoli z údajů můžete poté změnit.",
+    'LAN_LINKS_PRESET_HELP' => "Vyplní URL adresu, název a třídu uživatelů pro odkaz, který e107 umí sestavit. Kterýkoli z údajů můžete poté změnit.",
     'LAN_LINKS_PRESET_OVERWRITE' => "Tímto se nahradí již zadaná URL adresa a název.",
     'LAN_LINKS_URL_HELP' => "Cesta od kořene webu, např. news.php, nebo úplná adresa. {E_TOKEN} se nahradí vlastním bezpečnostním tokenem každého návštěvníka; index.php?logout jej potřebuje.",
     'LAN_LINKS_URL_REQUIRED' => "Zadejte URL adresu nebo vyberte předdefinovaný odkaz.",

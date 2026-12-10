@@ -33,7 +33,7 @@ return [
     'UPLLAN_33' => "Maximální velikost",
     'UPLLAN_34' => "Maximální velikost nahrávání (bajty). Nastavte další omezení v souboru php.ini a nastavte filetypes.xml",
     'UPLLAN_37' => "Práva",
-    'UPLLAN_38' => "nastavte uživatelskou skupinu, která může nahrávat soubory.",
+    'UPLLAN_38' => "nastavte třídu uživatelů, která může nahrávat soubory.",
     'UPLLAN_41' => "Upozornění - nahrávání souborů je v php.ini zakázáno, soubory nelze nahrávat, dokud je nepovolíte.",
     'UPLLAN_45' => "Skutečně si přejete smazat tento nahraný soubor?",
     'UPLAN_COPYTODLM' => "Kopírovat do správce stahování",

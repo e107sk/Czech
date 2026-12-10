@@ -32,7 +32,7 @@ return [
     'IMALAN_7' => "Nastavení obrázku",
     'IMALAN_8' => "Upravit nastavení obrázku",
     'IMALAN_9' => "Nastavení uložena",
-    'IMALAN_10' => "Třída nutná pro zasílání obrázků",
+    'IMALAN_10' => "Třída pro zobrazení obrázků",
     'IMALAN_11' => "Určit uživatele, kteří mohou zasílat obrázky (pokud je to povoleno)",
     'IMALAN_12' => "Vypnutá metoda obrázku",
     'IMALAN_13' => "Co se má stát s nahraným obrázkem, pokud je jejich zasílání vypnuté",

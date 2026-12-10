@@ -60,7 +60,7 @@ return [
     'RL_LAN_068' => "D/L ID",
     'RL_LAN_069' => "Název souboru",
     'RL_LAN_071' => "Registrace uživatele (ignoruje nastavení výše)",
-    'RL_LAN_072' => "Potvrzení ověřovacího emailu (ignoruje nastavení výše)",
+    'RL_LAN_072' => "Potvrzovací e-mail registrace (ignoruje nastavení třídy výše)",
     'RL_LAN_073' => "Přihlášení / Odhlášení",
     'RL_LAN_075' => "Změna uživatelského jména",
     'RL_LAN_076' => "Změna hesla",

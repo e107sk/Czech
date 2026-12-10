@@ -12,6 +12,7 @@
 * site, the site = web; často se vynechává
 * Sticky = připnutá (novinka), připnuté (vlákno)
 * User = uživatel (účet).
+* Userclass, user class = třída uživatelů (krátce třída); User Classes = Třídy uživatelů; userclass group = skupina tříd. Netýká se třídění (Sort).
 * template = šablona (ne vzhled, ne téma)
 * Theme = téma (téma, tématu, témata, témat); ne vzhled, šablona, motiv. Téma je středního rodu: nové téma, vaše téma, tato témata, která…
 * Thread = vlákno (vlákna, vláken); Topic = téma. Podle anglického slova v klíči.

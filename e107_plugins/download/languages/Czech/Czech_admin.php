@@ -79,7 +79,7 @@ return [
     'DOWLAN_113' => "Třída uživatelů",
     'DOWLAN_114' => "Přidat nový limit",
     'DOWLAN_115' => "Upravit limity",
-    'DOWLAN_116' => "Limit pro tuto uživatelskou třídu již existuje",
+    'DOWLAN_116' => "Limit pro tuto třídu uživatelů již existuje",
     'DOWLAN_117' => "Limit byl úspěšně přidán",
     'DOWLAN_118' => "Limit nebyl přidán - neznámá chyba",
     'DOWLAN_119' => "Limit byl úspěšně odstraněn",

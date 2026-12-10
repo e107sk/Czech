@@ -17,7 +17,7 @@
 
 return [
     'US_LAN_1' => "Vybrat uživatele",
-    'US_LAN_2' => "Vybrat uživatelskou skupinu",
+    'US_LAN_2' => "Vybrat třídu uživatelů",
     'US_LAN_3' => "Všichni uživatelé",
     'US_LAN_4' => "Hledat uživatelské jméno",
     'US_LAN_5' => "Nalezení uživatelé",

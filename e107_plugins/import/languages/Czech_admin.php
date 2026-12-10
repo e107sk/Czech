@@ -36,7 +36,7 @@ return [
     'LAN_CONVERT_13' => "CSV souboru",
     'LAN_CONVERT_14' => "Formát importu databáze",
     'LAN_CONVERT_15' => "K dispozici nejsou žádné importní převodníky",
-    'LAN_CONVERT_16' => "Původní uživatelské třídy",
+    'LAN_CONVERT_16' => "Původní třídy uživatelů",
     'LAN_CONVERT_17' => "Heslo v souboru CSV není již zašifrována",
     'LAN_CONVERT_18' => "(Heslo musí být uložen v MD5 šifrování)",
     'LAN_CONVERT_19' => "Hostitel databáze",

@@ -43,7 +43,7 @@ define("ADLAN_PM_31", "Userclass povoleno posílat userclass");
 define("ADLAN_PM_33", "Neaktivní (bez limitů)");
 define("ADLAN_PM_34", "Souhrny SZ");
 define("ADLAN_PM_35", "Rozměry schránky SZ");
-define("ADLAN_PM_36", "Uživatelská skupina");
+define("ADLAN_PM_36", "Třída uživatelů");
 define("ADLAN_PM_37", "Výpočet omezení");
 define("ADLAN_PM_38", "Velikost omezení (v KB)");
 define("ADLAN_PM_39", "Doručená pošta");

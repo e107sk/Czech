@@ -23,6 +23,6 @@
 
 return [
     'LAN_AL_AUTH_01' => "ALT ověření nastavení změnilo",
-    'LAN_AL_AUTH_02' => "ALT auth rozšířena tříd uživatelů změnil",
+    'LAN_AL_AUTH_02' => "Alt auth: rozšířené třídy uživatelů změněny",
     'LAN_AL_AUTH_03' => "ALT auth metodu nastavení změněno",
 ];

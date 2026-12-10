@@ -63,7 +63,7 @@ return [
     'USRLAN_85' => "uživatelů, kteří si neaktivovali své účty - kliknutím níže, je smažete.",
     'USRLAN_86' => "Ověřený uživatel",
     'USRLAN_87' => "Nastavení uživatele změněno",
-    'USRLAN_88' => "Nastavení skupiny uživatele, změněno",
+    'USRLAN_88' => "Třídy uživatelů aktualizovány",
     'USRLAN_90' => "Hledat/Obnovit",
     'USRLAN_91' => "Třída",
     'USRLAN_92' => "Neplatné znaky v uživatelském jméně",

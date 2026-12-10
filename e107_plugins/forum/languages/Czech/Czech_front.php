@@ -37,7 +37,7 @@ return [
     'LAN_FORUM_0005' => "Toto fórum je omezen pouze správcům", // LAN_406",
     'LAN_FORUM_0006' => "Toto fórum je omezen na členy pouze", // LAN_407",
     'LAN_FORUM_0007' => "To je jen pro čtení Fórum", // LAN_408",
-    'LAN_FORUM_0008' => "To je třída omezeným Fórum", // LAN_409",
+    'LAN_FORUM_0008' => "Toto fórum je omezeno na určitou třídu", // LAN_409",
     'LAN_FORUM_0009' => "Informace", // LAN_191",
     'LAN_FORUM_0010' => "Nejaktivnější uživatelé", // LAN_429",
     'LAN_FORUM_0011' => "Témata s nejvíce zobrazeními", // LAN_430",
