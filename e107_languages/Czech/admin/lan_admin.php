@@ -376,7 +376,7 @@ return [
     'LAN_COMMENTS_ALLOWED' => "Komentáře povoleny",
     'LAN_PERSONALIZE' => "Přizpůsobení",
     'LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE' => "Nastavení nebylo uloženo, protože nebyly provedeny žádné změny.",
-    'LAN_DASHBOARD_LAYOUT' => "Rozložení Dashboardu",
+    'LAN_DASHBOARD_LAYOUT' => "Rozložení nástěnky",
     'LAN_UNAVAILABLE' => "Není k dispozici",
     'LAN_UNINSTALL' => "Odinstalovat",
     'LAN_NO_LABEL_PROVIDED' => "Bez označení",
@@ -443,5 +443,6 @@ return [
     'LAN_EMULATION_TEMPORARY' => "Emulace oprávnění je dočasná. Vaše identita se nemění a emulace skončí, jakmile se odhlásíte.",
     'LAN_EMULATION_STOP' => "Ukončit emulaci",
     'ADLAN_REFUSED_TOKEN_MISSING' => "Požadavek nebyl proveden, protože neobsahoval bezpečnostní token. Použijte ovládací prvky na nástěnce administrace, nikoli záložku v prohlížeči nebo odkaz z jiného webu.",
+    'ADLAN_SITEURL_NO_HOST' => "URL adresa vašeho webu neobsahuje webovou adresu. Nastavte ji na úplnou adresu, kterou používají návštěvníci, včetně http:// nebo https://, v Administrace -> Předvolby -> Informace o webu. Dokud není nastavena, odkazy vytvářené tam, kde není žádný příchozí požadavek, ze kterého by šlo adresu převzít, například v e-mailech odesílaných naplánovanou úlohou, se zapisují jako relativní cesty a mimo web nebudou fungovat.",
     'ADLAN_PRIVACY_TIER_DARK_NO_CONTACT' => "Tento web má nastavenou úroveň soukromí „Bez spojení s e107.org“, takže e107 nekontaktuje e107.org ani stránky pro stahování projektu e107. Úroveň se nastavuje v Administrace -> Nastavení -> Soukromí.",
 ];

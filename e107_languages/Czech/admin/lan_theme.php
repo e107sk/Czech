@@ -110,7 +110,7 @@ return [
     'TPVLAN_85' => "Připojování...",
     'TPVLAN_86' => "Nemohu změnit téma webu.",
     'TPVLAN_88' => "Převodník",
-    'TPVLAN_89' => "Aplikujte předvolby řídicího panelu všem správcům",
+    'TPVLAN_89' => "Použít předvolby nástěnky pro všechny administrátory",
     'TPVLAN_91' => "Vytvořit nové téma na základě",
     'TPVLAN_92' => "Nový adresář tématu",
     'TPVLAN_93' => "Výběr",

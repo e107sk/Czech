@@ -35,7 +35,7 @@ return [
     'LWLAN_53' => "Popis tlačítka pouze",
     'LWLAN_54' => "Slovní odkaz a popis",
     'LWLAN_55' => "Otevřít odkaz v novém okně",
-    'LWLAN_58' => "Pref háček převedena do 0,8",
+    'LWLAN_58' => "Hook předvoleb převeden do formátu 0.8",
     'LWLAN_59' => "Povolení funkcí Ajax",
     'LWLAN_64' => "Potlačit odkaz na aktuální stránce",
     'LWLAN_66' => "Vlastní CSS  třída",

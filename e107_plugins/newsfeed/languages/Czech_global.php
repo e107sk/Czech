@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_NEWSFEEDS_NAME' => "RSS novinek",
-    'LAN_PLUGIN_NEWSFEEDS_DESCRIPTION' => "Tento plugin vybere rss novinky z jiných internetových stránek a zobrazí je podle vašich nastavení.",
+    'LAN_PLUGIN_NEWSFEEDS_DESCRIPTION' => "Tento plugin načítá RSS kanály z jiných webů a zobrazí je podle vašich předvoleb.",
 ];

@@ -22,7 +22,7 @@ return [
     'CACLAN_11' => "Mezipaměť obsahu",
     'CACLAN_12' => "Mezipaměť systému",
     'CACLAN_13' => "Mezipaměť obsahu, obsahuje veškerý vykreslené stránky vašeho webu.",
-    'CACLAN_14' => "Mezipaměť systému, obsahuje systémové konfigurační informace. To zahrnuje nastavení webu, právě aktivní menu, atd.",
+    'CACLAN_14' => "Mezipaměť systému obsahuje informace o konfiguraci systému. Patří sem předvolby webu, aktuálně aktivní menu atd. Neobsahuje žádný skutečný obsah.",
     'CACLAN_16' => "Vyprázdnit systémovou mezipamět",
     'CACLAN_17' => "Aktuálně obsahuje",
     'CACLAN_18' => "soubor",

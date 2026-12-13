@@ -248,7 +248,7 @@ return [
     'LAN_MAILOUT_255' => "E-mail ze šablony, ID:",
     'LAN_MAILOUT_256' => "Zpět",
     'LAN_MAILOUT_257' => "Generovaná šablona",
-    'LAN_MAILOUT_259' => "V předvolbách nejsou vybrány žádné „zdroje e-mailové adresy“",
+    'LAN_MAILOUT_259' => "V předvolbách nejsou vybrány žádné 'zdroje e-mailových adres'",
     'LAN_SEND' => "Odeslat",
     'LAN_HOLD' => "Držet",
     'LAN_MAILOUT_260' => "User-Type",

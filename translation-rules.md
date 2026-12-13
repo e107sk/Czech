@@ -12,6 +12,10 @@
 * Permission = oprávnění
 * Plugin = plugin (plugin, pluginu, pluginy, pluginů, pluginem); ne doplněk, modul, rozšíření. „modul“ zůstává jen tam, kde nejde o plugin e107 (např. PHP modul ldap). Názvy souborů, cesty, plugin.xml a klíče se nemění.
 * Preferences, prefs = předvolby (vždy, bez ohledu na místo použití); Settings = nastavení.
+* Dashboard = nástěnka.
+* Hlášky: při probíhající činnosti sloveso (Převádím, Aktualizuji), u výsledku příčestí (Přidaná předvolba:), popis k seznamu (Odstraněné zastaralé předvolby:). Ověřit kontext v kódu.
+* DB nástroje (lan_db.php): názvy mají čísla „ 1.“ až „11.“ jako SK, nemazat.
+* Uvozovky jako v EN (jednoduché zůstávají jednoduché).
 * Preset (Menu Presets) = menu podle tématu: Použít menu podle tématu, Oblast podle tématu. Ne předvolba (= Preferences).
 * site, the site = web; často se vynechává
 * Sticky = připnutá (novinka), připnuté (vlákno)

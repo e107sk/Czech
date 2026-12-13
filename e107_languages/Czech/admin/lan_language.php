@@ -25,7 +25,7 @@ return [
     'LANG_LAN_08' => "Nahradit existující tabulky? (data budou ztracena).",
     'LANG_LAN_11' => "Smazat nezaškrtnuté tabulky výše (pokud existují).",
     'LANG_LAN_12' => "Povolit vícejazyčné tabulky",
-    'LANG_LAN_13' => "Nastavení jazyka",
+    'LANG_LAN_13' => "Předvolby jazyka",
     'LANG_LAN_14' => "Základní jazyk webu",
     'LANG_LAN_15' => "Zaškrtnutím zkopírujete data ze základního jazyka. (Užitečné pro odkazy, kategorie novinek atd.)",
     'LANG_LAN_16' => "Použít vícejazyčnou databázi",
