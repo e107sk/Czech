@@ -24,7 +24,7 @@ return [
     'LAN_dl_14' => "Ohodnotit tento soubor",
     'LAN_dl_16' => "stažení z",
     'LAN_dl_29' => "Staženo",
-    'LAN_dl_30' => "Email autora",
+    'LAN_dl_30' => "E-mail autora",
     'LAN_dl_31' => "Web autora",
     'LAN_dl_36' => "Nové soubory ke stažení",
     'LAN_dl_40' => "Náhled",

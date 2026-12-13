@@ -37,7 +37,7 @@ return [
     'DOWLAN_12' => "Jméno",
     'DOWLAN_13' => "Soubor",
     'DOWLAN_15' => "Autor",
-    'DOWLAN_16' => "Email autora",
+    'DOWLAN_16' => "E-mail autora",
     'DOWLAN_17' => "Web autora",
     'DOWLAN_18' => "Popis",
     'DOWLAN_19' => "Hlavní obrázek",

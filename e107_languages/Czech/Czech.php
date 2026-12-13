@@ -132,7 +132,7 @@ return [
     "LAN_TITLE" => "Nadpis",
     "LAN_MESSAGE" => "Zpráva",
     "LAN_USER" => "Uživatel",
-    "LAN_EMAIL" => "Emailová adresa",
+    "LAN_EMAIL" => "E-mailová adresa",
     "LAN_WROTE" => "napsal",
     "LAN_RE_ORDER" => "Znovu seřadit",
     "LAN_RELATED" => "Souvisejíci",

@@ -18,5 +18,5 @@ return [
     'LAN_MEMBERS_1' => "Toto je oblast s omezeným přístupem.",
     'LAN_MEMBERS_2' => "Pro pokračování se prosím [log in]",
     'LAN_MEMBERS_3' => "nebo se [register] jako člen.",
-    'LAN_MEMBERS_4' => "Klikněte zde pro návrat na hlavní stránku",
+    'LAN_MEMBERS_4' => "Klikněte zde pro návrat na úvodní stránku.",
 ];

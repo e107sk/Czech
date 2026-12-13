@@ -18,10 +18,10 @@
 // define("BANLAN_4", "Remove ban");
 
 return [
-    'BANLAN_5' => "Zadejte IP adresu, rozsah adres, emailovou adresu nebo vzor názvu hostitele",
+    'BANLAN_5' => "Zadejte IP adresu, rozsah adres, e-mailovou adresu nebo vzor názvu hostitele",
     'BANLAN_7' => "Odůvodnění",
     'BANLAN_9' => "Zablokovat uživatelům přístup na web podle e-mailu, IP nebo adresy hostitele",
-    'BANLAN_10' => "IP / Email / Odůvodnění",
+    'BANLAN_10' => "IP / E-mail / Odůvodnění",
     'BANLAN_11' => "Automatické zablokování: Více než 10 neúspěšných pokusů o přihlášení",
     'BANLAN_15' => "Zprávy / Doby zablokování",
     'BANLAN_16' => "Zablokování",
@@ -116,10 +116,10 @@ return [
     'BANLAN_123' => "Přidat",
     'BANLAN_124' => "Vyprší",
     'BANLAN_125' => "Použití mé IP adresy",
-    'BANLAN_126' => "IP / Email",
+    'BANLAN_126' => "IP / E-mail",
     'BANLAN_127' => "Smazat všechny neúspěšná přihlášení z databáze ( [x] )",
-    'BANLAN_ENTRY_FORMATS' => "Adresa (10.77.66.65, 2001:db8::1), rozsah (10.77.66.0/24, 10.77.66.1-10.77.66.100, 10.77.66.*, 2001:db8::/32), emailová adresa (user@example.com, *@example.com) nebo vzor názvu hostitele (*.example.com)",
-    'BANLAN_ENTRY_INVALID' => "Tento záznam není adresa, rozsah, emailová adresa ani vzor názvu hostitele, takže by jej nic nevynucovalo. Nebyl uložen. Blok CIDR začíná svou síťovou adresou: 10.77.66.0/24, nikoli 10.77.66.65/24.",
+    'BANLAN_ENTRY_FORMATS' => "Adresa (10.77.66.65, 2001:db8::1), rozsah (10.77.66.0/24, 10.77.66.1-10.77.66.100, 10.77.66.*, 2001:db8::/32), e-mailová adresa (user@example.com, *@example.com) nebo vzor názvu hostitele (*.example.com)",
+    'BANLAN_ENTRY_INVALID' => "Tento záznam není adresa, rozsah, e-mailová adresa ani vzor názvu hostitele, takže by jej nic nevynucovalo. Nebyl uložen. Blok CIDR začíná svou síťovou adresou: 10.77.66.0/24, nikoli 10.77.66.65/24.",
     'BANLAN_ENTRY_COVERS_YOU' => "Tento rozsah zahrnuje i vaši vlastní adresu [x], takže jeho uložením byste si zablokovali přístup k tomuto webu. Nebyl uložen. Pokud to myslíte vážně, přidejte nejprve svou adresu na bílý seznam.",
     'BANLAN_ENTRY_NOT_ENFORCED' => "Nevynucováno",
 ];

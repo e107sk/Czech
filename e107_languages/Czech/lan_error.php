@@ -42,7 +42,7 @@ return [
     'LAN_ERROR_30' => "[6]: Nelze se spojit s databází. Zkontrolujte, zda soubor e107_config.php obsahuje správné informace.",
     'LAN_ERROR_31' => "[7]: SQL server běží, ale nelze se připojit k databázi [x].<br />Zkontrolujte, zda databáze funguje a zda soubor e107_config.php obsahuje správné informace.",
     'LAN_ERROR_32' => "Pro dokončení aktualizace zkopírujte následující text do souboru e107_config.php:",
-    'LAN_ERROR_33' => "Procesní chyba! Běžně přesměruji na domácí stránku.",
+    'LAN_ERROR_33' => "Procesní chyba! Běžně přesměruji na úvodní stránku.",
     'LAN_ERROR_34' => "Neznámá chyba! Prosím, kontaktujte administrátora stránek:",
     'LAN_ERROR_35' => "Chyba 400 - Chybný požadavek - server nerozumí požadavku. Příčinou může být chybně formulovaný dotaz nebo chyba v URL adrese.",
     'LAN_ERROR_36' => "Při pokusu o přístup došlo k chybnému formátování stránky.",

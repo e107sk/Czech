@@ -16,15 +16,15 @@
 
 
 return [
-    'FRTLAN_13' => "Nastavení vstupní stránky",
+    'FRTLAN_13' => "Nastavení aktuální úvodní stránky",
     'FRTLAN_30' => "Vlastní stránka",
     'FRTLAN_35' => "Po přihlášení",
     'FRTLAN_42' => "Přidat nové pravidlo",
     'FRTLAN_43' => "Třída",
     'FRTLAN_46' => "Upravit existující pravidlo",
-    'FRTLAN_49' => "Výchozí stránka",
+    'FRTLAN_49' => "Úvodní stránka",
     'FRTLAN_51' => "Jiná",
-    'FRTLAN_PAGE_TITLE' => "Titulní stránka",
+    'FRTLAN_PAGE_TITLE' => "Úvodní stránka",
     'FRTLAN_56' => "duplicitní definice pro třídu:",
     'FRTLAN_57' => "Chyba programu",
     'FRTLAN_61' => "Výběr",

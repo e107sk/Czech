@@ -20,7 +20,7 @@ return [
     'LAN_HERO_ADMIN_004' => "Obrázek / video",
     'LAN_HERO_ADMIN_005' => "Média",
     'LAN_HERO_ADMIN_006' => "Štítek",
-    'LAN_HERO_ADMIN_007' => "Nezapomeňte povolit menu hrdiny na domovské stránce pomocí [Správce menu].",
+    'LAN_HERO_ADMIN_007' => "Nezapomeňte povolit menu hrdiny na úvodní stránce pomocí [Správce menu].",
     'LAN_HERO_ADMIN_009' => "Balíček ikon",
     'LAN_HERO_ADMIN_010' => "Styl ikon",
     'LAN_HERO_ADMIN_011' => "Automatický interval snímků",

@@ -120,7 +120,7 @@ return [
     'USRLAN_165' => "Uživatelské jméno [x] jméno [y] admin zrušeno",
     'USRLAN_166' => "ID uživatele [x] jméno [y] schváleno",
     'USRLAN_167' => "ID ověřovacího e-mailu [x] odkázat na [y] na [z]",
-    'USRLAN_169' => "Celkem [x] odstraněné emaily byly smazány",
+    'USRLAN_169' => "Celkem [x] odstraněné e-maily byly smazány",
     'USRLAN_170' => "Náhodné uživatelské jméno",
     'USRLAN_171' => "Náhodné heslo",
     'USRLAN_172' => "Uživatelský účet byl vytvořen s následujícím:",

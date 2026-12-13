@@ -16,5 +16,5 @@
 return [
     'LAN_PLUGIN_HERO_NAME' => "Hrdina",
     'LAN_PLUGIN_HERO_SUMMARY' => "Správa oblasti 'Hero' na úvodní stránce",
-    'LAN_PLUGIN_HERO_DESCRIPTION' => "Obrázkový a textový posuvník s animovanými odrážkami v hlavní části domovské stránky.",
+    'LAN_PLUGIN_HERO_DESCRIPTION' => "Obrázkový a textový posuvník s animovanými odrážkami v hlavní části úvodní stránky.",
 ];

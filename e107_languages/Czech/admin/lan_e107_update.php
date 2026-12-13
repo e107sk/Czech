@@ -37,7 +37,7 @@ return [
     'LAN_UPDATE_28' => " [x] uložených e-mailů přesunuto",
     'LAN_UPDATE_29' => "V závislosti na konkrétní konfiguraci může být zapotřebí spustit proces aktualizace několikrát.",
     'LAN_UPDATE_37' => "Přidání indexu [x] tabulky [y]",
-    'LAN_UPDATE_38' => "Aktualizace nastavení titulní stránky",
+    'LAN_UPDATE_38' => "Aktualizace nastavení úvodní stránky",
     'LAN_UPDATE_40' => "Aktualizace tabulek novinek",
     'LAN_UPDATE_41' => "Zpracování polí uživatelských pásem",
     'LAN_UPDATE_42' => "Chyba přenosu dat časových pásem uživatelů - zastaveno",

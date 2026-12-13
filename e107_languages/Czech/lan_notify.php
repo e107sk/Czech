@@ -25,7 +25,7 @@ return [
     'NT_LAN_FL_1' => "Zablokování za zahlcování",
     'NT_LAN_FL_2' => "IP adresa zablokována pro pokus o DoS útok",
     'NT_LAN_SN_1' => "Novinka vložena",
-    'NT_LAN_ML_1' => "Hromadný email byl úspěšně odeslán",
+    'NT_LAN_ML_1' => "Hromadný e-mail byl úspěšně odeslán",
     'NT_LAN_NU_1' => "Aktualizováno",
     'NT_LAN_ND_1' => "Novinka smazána",
     'NT_LAN_ND_2' => "ID smazané novinky",

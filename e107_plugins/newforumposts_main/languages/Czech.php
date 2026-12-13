@@ -21,7 +21,7 @@ return [
     'NFPM_LAN_6' => "Vlákna",
     'NFPM_LAN_7' => "od",
 	
-    'NFPM_L1' => "Tento plugin po aktivaci a následném nastavení v administraci, Umožní na hlavní straně zobrazovat seznam posledních příspěvků fóra.",
+    'NFPM_L1' => "Tento plugin zobrazuje na úvodní stránce seznam nových příspěvků fóra.",
     'NFPM_L2' => "Poslední příspěvky fóra",
     'NFPM_L3' => "Pro konfiguraci pokračujte do administrace na položku tohoto pluginu.",
     'NFPM_L4' => "Aktivujte zvolením oblasti pro zobrazení.",

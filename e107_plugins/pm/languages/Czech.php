@@ -24,7 +24,7 @@ return [
     'LAN_PM_7' => "Smajlíci",
     'LAN_PM_8' => "Přílohy",
     'LAN_PM_9' => "Potvrzení",
-    'LAN_PM_10' => "Zaslat upozornění na email, až bude tato zpráva přečtená",
+    'LAN_PM_10' => "Zaslat upozornění na e-mail, až bude tato zpráva přečtená",
     'LAN_PM_11' => "přidat další přílohu",
     'LAN_PM_12' => "Nemáte povolení používat soukromé zprávy",
     'LAN_PM_13' => "Adresář s odeslanou poštou máte na {PERCENT}% plný, takže nemůžete odeslat SZ, dokud některé nevymažete",

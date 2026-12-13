@@ -43,7 +43,7 @@ return [
     'LAN_LOGINMENU_34' => "Zobrazit nové komentáře",
     'LAN_LOGINMENU_36' => "Zobrazit nové členy",
     'LAN_LOGINMENU_39' => "Opustit administraci",
-    'LAN_LOGINMENU_40' => "Znovu poslat aktivační E-mail",
+    'LAN_LOGINMENU_40' => "Znovu poslat aktivační e-mail",
     'LAN_LOGINMENU_41' => "Nastavení přihlašovací menu",
     'LAN_LOGINMENU_37' => "Zobrazit",
     'LAN_LOGINMENU_38' => "Přihlašovací menu - další odkazy",

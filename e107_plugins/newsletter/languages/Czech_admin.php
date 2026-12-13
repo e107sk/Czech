@@ -40,7 +40,7 @@ return [
     'NLLAN_39' => "Vydání zpravodaje uložené v databázi - k odeslání, klepněte v nabídce Možnosti na tlačítko \"Uvolnit vydání\".",
     'NLLAN_40' => "Zpravodaj přidán do fronty - vydání odesláno [x] odběratelům.",
     'NLLAN_41' => "Nebyli nalezeni žádní odběratelé - e-mail byl zrušen",
-    'NLLAN_44' => "Titulní stránka zpravodaje",
+    'NLLAN_44' => "Úvodní stránka zpravodaje",
     'NLLAN_45' => "Vytvoření zpravodaje",
     'NLLAN_46' => "Vytvoření e-mailové",
     'NLLAN_47' => "Možnosti zpravodaje",

@@ -14,7 +14,7 @@
 
 return [
     'PAGE_NAME' => "Nahrávání souborů",
-    'LAN_UL_001' => "Neplatný Email",
+    'LAN_UL_001' => "Neplatný e-mail",
     'LAN_UL_002' => "Litujeme. Nemáte oprávnění k nahrání souboru.",
     'LAN_UL_020' => "Chyba",
     'LAN_UL_021' => "Nahrávání souboru selhalo",
@@ -32,7 +32,7 @@ return [
     'LAN_UL_037' => "Musíte specifikovat kategorii",
     'LAN_UL_038' => "",
     'LAN_61' => "Vaše jméno:",
-    'LAN_112' => "Email:",
+    'LAN_112' => "E-mail:",
     'LAN_144' => "Domovská stránka:",
     'LAN_402' => "Pro nahrání souborů na tento server musíte být registrovaným členem.",
     'LAN_404' => "Děkujeme. Váš soubor byl přijat a po prověření bude zveřejněn.",
