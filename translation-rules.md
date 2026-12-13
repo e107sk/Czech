@@ -1,8 +1,9 @@
 # Pravidla pro překlad
-* e-mail se spojovníkem ve všech tvarech: e-mail, e-mailu, v e-mailu, e-maily, e-mailová adresa, na začátku věty E-mail. Nikdy ne v klíčích (LAN_EMAIL), placeholderech ({EMAIL}, [email]), HTML (type="email", mailto:), e-mailových adresách ani v anglickém textu odkazu.
+* e-mail se spojovníkem ve všech tvarech: e-mail, e-mailu, v e-mailu, e-maily, e-mailová adresa, na začátku věty E-mail. Nikdy ne v klíčích (LAN_EMAIL), placeholderech ({EMAIL}, [email]), HTML (type="email", mailto:), názvech typů polí (Textová kolonka (email)), e-mailových adresách ani v anglickém textu odkazu.
 
 
 * Ban, banned = zablokovat, zablokovaný, zablokování; ban list = seznam blokovaných; unban = odblokovat. Ne zákaz, blokace, ban. „zakázat/zakázaný“ jen pro Disable.
+* Front Page, Homepage, home page (webu) = úvodní stránka; ne hlavní, domovská, titulní stránka ani úvodní strana. Netýká se Homepage uživatele (URL v profilu) ani Main Page.
 * Disabled = zakázáno; Bounced (e-mail) = nedoručitelný
 * directory, folder = adresář (adresáře, adresářů); ne složka. Adresář je mužského rodu: nový adresář, adresář není zapisovatelný. Výjimka: složka pošty v soukromých zprávách.
 * Member(s) = člen, členové; members only = pouze pro členy. User (účet) zůstává uživatel.
