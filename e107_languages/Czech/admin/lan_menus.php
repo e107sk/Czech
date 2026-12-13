@@ -37,7 +37,7 @@ return [
     'MENLAN_27' => "Toto menu bude [b]SKRYTO[/b] pouze na následujících stranách",
     'MENLAN_28' => "Vkládejte pouze jednu stranu na řádek a URL dostatečně dlouhou na to, aby byla strana správně rozeznána. Pokud vyžadujete, aby se konec URL přesně shodoval, vlože na konec znak ! (vykřičník). Příklad: [b]page.php?1![/b]",
     'MENLAN_30' => "Pro zobrazení oblastí a jejich umístění u vlastních vzhledů, vyberte zde vlastní rozvržení.",
-    'MENLAN_31' => "Základní rozvržení",
+    'MENLAN_31' => "Hlavní rozvržení",
     'MENLAN_33' => "Vlastní rozvržení",
     'MENLAN_34' => "Vložené",
     'MENLAN_36' => "Zvolte menu, která chcete aktivovat...",

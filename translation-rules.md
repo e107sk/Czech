@@ -6,6 +6,7 @@
 * Front Page, Homepage, home page (webu) = úvodní stránka; ne hlavní, domovská, titulní stránka ani úvodní strana. Netýká se Homepage uživatele (URL v profilu) ani Main Page.
 * Disabled = zakázáno; Bounced (e-mail) = nedoručitelný
 * directory, folder = adresář (adresáře, adresářů); ne složka. Adresář je mužského rodu: nový adresář, adresář není zapisovatelný. Výjimka: složka pošty v soukromých zprávách.
+* Layout = rozvržení (ne vrstva); Default Layout = hlavní rozvržení (použije se, pokud není přiřazeno jiné); Custom Layout = vlastní rozvržení.
 * Member(s) = člen, členové; members only = pouze pro členy. User (účet) zůstává uživatel.
 * News, news item = novinka, novinky
 * Permission = oprávnění
