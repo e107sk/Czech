@@ -21,4 +21,5 @@ return [
     'LAN_DL_NT_03' => "Soubor byl ohlášen [x] s následující poznámkou:",
     'LAN_DL_NT_04' => "Klepnutím na [zde] zobrazíte ohlášení o nefunkčním stahování.",
     'LAN_DL_LATEST_01' => "Nahlášené nefunkční stahování",
+    'LAN_PLUGIN_DOWNLOAD_PERMISSION' => "Soubory ke stažení a jejich kategorie, zrcadla, limity, nastavení a hlášení o nefunkčních stahováních",
 ];

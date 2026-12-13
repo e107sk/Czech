@@ -349,7 +349,7 @@ return [
     'LAN_UI_FILTER_PAST_MONTH' => "Poslední měsíc",
     'LAN_UI_FILTER_PAST_XMONTHS' => "Minulých [x] měsíců",
     'LAN_UI_FILTER_PAST_YEAR' => "Poslední rok",
-    'LAN_USER_MANAGEALL' => "Spravovat uživatele, uživatelské třídy a rozšířené uživatelské pole",
+    'LAN_USER_MANAGEALL' => "Spravovat nastavení uživatelů, tříd uživatelů a rozšířených polí uživatelů",
     'LAN_USER_LIST' => "Seznam uživatelů",
     'LAN_USER_QUICKADD' => "Rychlé vložení uživatele",
     'LAN_USER_NOT_FOUND' => "Uživatel nenalezen.",
@@ -443,4 +443,5 @@ return [
     'LAN_EMULATION_TEMPORARY' => "Emulace oprávnění je dočasná. Vaše identita se nemění a emulace skončí, jakmile se odhlásíte.",
     'LAN_EMULATION_STOP' => "Ukončit emulaci",
     'ADLAN_REFUSED_TOKEN_MISSING' => "Požadavek nebyl proveden, protože neobsahoval bezpečnostní token. Použijte ovládací prvky na nástěnce administrace, nikoli záložku v prohlížeči nebo odkaz z jiného webu.",
+    'ADLAN_PRIVACY_TIER_DARK_NO_CONTACT' => "Tento web má nastavenou úroveň soukromí „Bez spojení s e107.org“, takže e107 nekontaktuje e107.org ani stránky pro stahování projektu e107. Úroveň se nastavuje v Administrace -> Nastavení -> Soukromí.",
 ];

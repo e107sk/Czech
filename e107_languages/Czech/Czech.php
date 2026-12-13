@@ -150,5 +150,6 @@ return [
     "LAN_PLEASEWAIT" => "Prosím čekejte",
     "LAN_CHOOSE_FILE" => "Vybrat soubor",
     "LAN_REQUIRED" => "Požadované",
+    'LAN_UNSUBSCRIBE_SIGN_IN' => "Tento odkaz pro odhlášení odběru již nelze použít. Přihlaste se a spravujte své odběry ve [svém nastavení].",
     "LAN_DEVELOPERMODE_CHECK" => "[b] Režim pro vývojáře je aktuálně zapnutý. Tento režim používejte pouze při vývoji! [/b] [br] Pokud používáte váš web v živé produkci, deaktivujte režim vývojáře. Je-li povolen režim vývojáře, mohou být citlivé informace zobrazeny veřejnosti!"
 ];

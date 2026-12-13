@@ -182,7 +182,7 @@ return [
     'LAN_AL_CPAGE_01' => "Vlastní stránka / nabídka byla přidána",
     'LAN_AL_CPAGE_02' => "Vlastní stránka / nabídka byla aktualizována",
     'LAN_AL_CPAGE_03' => "Vlastní stránka / nabídka byla smazána",
-    'LAN_AL_CPAGE_04' => "Aktualizace uživatelských stránek / nabídek",
+    'LAN_AL_CPAGE_04' => "Nastavení vlastních stránek/menu aktualizováno",
     'LAN_AL_EUF_01' => "EUF posunout nahoru",
     'LAN_AL_EUF_02' => "EUF posunout dolů",
     'LAN_AL_EUF_03' => "kategorie EUF se posunuly nahoru",

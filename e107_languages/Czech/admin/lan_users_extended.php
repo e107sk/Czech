@@ -31,7 +31,7 @@ return [
     'EXTLAN_16' => "Základní hodnota",
     'EXTLAN_17' => "Zadávejte hodnoty na jednotlivé řádky<br /> Podívejte se do nápovědy pro tabulku databáze.",
     'EXTLAN_18' => "Vyžadováno",
-    'EXTLAN_19' => "Následující údaj bude pro uživatele k vyplnění povinný.",
+    'EXTLAN_19' => "Uživatelé budou muset zadat hodnotu do tohoto pole při aktualizaci svého nastavení.",
     'EXTLAN_20' => "Určuje, kterých uživatelů se toto pole bude týkat.",
     'EXTLAN_21' => "Ovlivňuje, kdo toto pole ve svém uživatelském nastavení uvidí.",
     'EXTLAN_22' => "Ovlivňuje, kdo uvidí údaj na uživatelském profilu.<br />POZNÁMKA: Pokud údaj nastavíte na 'Pouze pro čtení', bude viditelný pouze pro administrátory a samotného člena.",

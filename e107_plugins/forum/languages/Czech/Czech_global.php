@@ -21,4 +21,5 @@ return [
     'FORUM_LAN_URL_DEFAULT_DESCR' => "Adresy URL typu 'GET' bez jediného vstupního bodu. Příklady:<br />http://yoursite.com/e107_plugins/forum/forum.php (index fóra)<br />http://yoursite.com/e107_plugins/forum/forum_viewtopic.php?id=2 (zobrazení vlákna)",
     'FORUM_LAN_URL_REWRITE_LABEL' => "SEF URL fórum (VE VÝVOJI)",
     'FORUM_LAN_URL_REWRITE_DESCR' => "Příklady:<br>VE VÝVOJI",
+    'LAN_PLUGIN_FORUM_PERMISSION' => "Fóra, jejich příspěvky, pravidla, nastavení a moderátoři a nahlášené příspěvky",
 ];

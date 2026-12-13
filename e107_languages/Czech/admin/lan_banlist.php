@@ -49,6 +49,7 @@ return [
     'BANLAN_49' => "CSV import: nesrovnané fronty",
     'BANLAN_50' => "Import CSV: Chyba zápisu záznamu zablokování na řádku",
     'BANLAN_51' => "Import souboru CSV: vítězný [y] linek dovezených ze souboru",
+    'BANLAN_IMPORT_FIELDS_INVALID' => "příliš mnoho polí (zkontrolujte nastavení oddělovače a uvozovek)",
     'BANLAN_52' => "Bílý seznam",
     'BANLAN_53' => "Přidat do bílého seznamu",
     'BANLAN_54' => "Žádný záznam v bílém seznamu",

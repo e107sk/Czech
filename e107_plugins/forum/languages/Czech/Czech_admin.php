@@ -161,7 +161,7 @@ return [
     'FORLAN_136' => "Vytvořit odkaz na plnou velikost obrázku",
     'FORLAN_137' => "Povolit změnu velikosti velkých obrázků a vytvořit odkaz na obrázek v původní velikosti. Pokud tuto funkci vypnete, původní obrázky budou smazány",
     'FORLAN_138' => "Pročistit tato fóra",
-    'FORLAN_139' => "Pro použití této možnosti musíte také zaškrtnout 'Povolit nahrávání obrázků' na stránce <a href='".e_ADMIN."image.php'>Obrázky</a>", // FIX html in LAN",
+    'FORLAN_139' => "Pro použití tohoto nastavení musíte také zaškrtnout 'Povolit zobrazování obrázků' na stránce <a href='".e_ADMIN."image.php'>Obrázky</a>", // FIX html in LAN",
     'FORLAN_140' => "Zobrazit",
 // 'FORLAN_141' => "Post",
     'FORLAN_142' => "Práva k vkládání příspěvků",

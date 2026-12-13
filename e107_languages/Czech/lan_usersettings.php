@@ -22,7 +22,7 @@ return [
     'LAN_USET_4' => "Maximální povolená výška",
     'LAN_USET_7' => "Různé",
     'LAN_USET_8' => "Podpis uživatele",
-    'LAN_USET_9' => "Některé vyžadované údaje (označených *) nejsou uvedené.",
+    'LAN_USET_9' => "Ve vašem nastavení chybí některá povinná pole (označená *).",
     'LAN_USET_10' => "Aktualizujte prosím vaše nastavení tak, aby bylo možné pokračovat.",
     'LAN_USET_11' => "Uživatelské jméno nemůže být použité. Vyberte si prosím jiné",
     'LAN_USET_12' => "Uživatelské jméno je krátké. Vyberte si prosím jiné",

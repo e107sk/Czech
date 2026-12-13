@@ -11,6 +11,7 @@
 * News, news item = novinka, novinky
 * Permission = oprávnění
 * Plugin = plugin (plugin, pluginu, pluginy, pluginů, pluginem); ne doplněk, modul, rozšíření. „modul“ zůstává jen tam, kde nejde o plugin e107 (např. PHP modul ldap). Názvy souborů, cesty, plugin.xml a klíče se nemění.
+* Preferences, prefs = předvolby (vždy, bez ohledu na místo použití); Settings = nastavení.
 * Preset (Menu Presets) = menu podle tématu: Použít menu podle tématu, Oblast podle tématu. Ne předvolba (= Preferences).
 * site, the site = web; často se vynechává
 * Sticky = připnutá (novinka), připnuté (vlákno)

@@ -38,4 +38,8 @@ return [
     'ADMSLAN_71' => "Zobrazit práva",
     'ADMSLAN_72' => "Administrátor ID: [x] jméno: [y] nové oprávnění:",
     'ADMSLAN_73' => "Administrátor ID: [x] jméno: [y]",
+    'ADMSLAN_PERMISSION_LANGUAGE' => "Nastavení jazyka a text, který může přidat kód na každou stránku; dává kontrolu nad webem",
+    'ADMSLAN_PERMISSION_PREFERENCES' => "Veškerá nastavení webu včetně toho, kdo smí vkládat HTML a skripty; dává kontrolu nad webem",
+    'ADMSLAN_PERMISSION_COMMENTS' => "Upravovat, schvalovat, blokovat a mazat komentáře a měnit nastavení komentářů",
+    'ADMSLAN_PERMISSION_MEDIA' => "Všechny položky, kategorie a nastavení médií a avatary členů",
 ];
