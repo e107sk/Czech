@@ -16,6 +16,8 @@
 * Hlášky: při probíhající činnosti sloveso (Převádím, Aktualizuji), u výsledku příčestí (Přidaná předvolba:), popis k seznamu (Odstraněné zastaralé předvolby:). Ověřit kontext v kódu.
 * DB nástroje (lan_db.php): názvy mají čísla „ 1.“ až „11.“ jako SK, nemazat.
 * Uvozovky jako v EN (jednoduché zůstávají jednoduché).
+* Find Plugins, Find Themes = Vyhledat pluginy, Vyhledat témata (prohledává se katalog e107.org).
+* Privacy tiers: functional = „Spojení s e107.org povolena“, dark = „Bez spojení s e107.org“.
 * Preset (Menu Presets) = menu podle tématu: Použít menu podle tématu, Oblast podle tématu. Ne předvolba (= Preferences).
 * site, the site = web; často se vynechává
 * Sticky = připnutá (novinka), připnuté (vlákno)

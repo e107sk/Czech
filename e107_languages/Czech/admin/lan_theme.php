@@ -70,7 +70,7 @@ return [
     'TPVLAN_59' => "Mějte na paměti, že přednastavený obsah [b]přepíše[/b] váš aktuální obsah stránek s následujícími",
     'TPVLAN_60' => "[x] záznamů v tabulce [y]",
     'TPVLAN_61' => "Chcete [b]nahradit[/b] aktuální obsah na stránkách, přednastaveným obsahem dodávaným se tématem?",
-    'TPVLAN_62' => "Najít témata",
+    'TPVLAN_62' => "Vyhledat témata",
     'TPVLAN_63' => "Převést",
     'TPVLAN_64' => "Tento průvodce vytvoří soubor theme.xml pro vaše téma.",
     'TPVLAN_65' => "Dříve než začnete:",
