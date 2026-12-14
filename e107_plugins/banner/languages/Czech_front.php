@@ -32,4 +32,7 @@ return [
     'BANNERLAN_31' => "Nelze použít",
     'BANNERLAN_35' => "Prokliky přes IP adresy",
     'BANNERLAN_39' => "Pro tento banner není přiřazen žádný obrázek.",
+    'BANNERLAN_STATS_VISIBILITY' => "Viditelnost",
+    'BANNERLAN_STATS_START' => "Začátek",
+    'BANNERLAN_STATS_END' => "Konec",
 ];

@@ -63,4 +63,5 @@ return [
     'CUSLAN_85' => "Ponechte prázdné pro použití výchozí hodnoty",
     'CUSLAN_86' => "Ponechte prázdné pro použití odpovídající stránky",
     'CUSLAN_87' => "Počet stránek",
+    'CUSLAN_CHAPTER_ROWS_LEFT_OUT' => "Vybrané záznamy ([x]) zůstaly ve své kapitole, která patří vlastní stránce nebo menu, které tento seznam neupravuje.",
 ];

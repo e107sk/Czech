@@ -52,4 +52,5 @@ return [
     'LAN_FEATUREBOX_SEF_EMPTY' => "Zadejte prosím pro tuto kategorii název shortcode obsahující písmena, číslice, - nebo _.",
     'LAN_FEATUREBOX_SEF_TAKEN' => "Tento název shortcode již používá jiná kategorie. Zvolte prosím jiný.",
     'LAN_FEATUREBOX_LAYOUT_RESERVED' => "Rozvržení Nepřiřazeno patří systémové kategorii. Zvolte prosím jiné rozvržení.",
+    'LAN_FEATUREBOX_CUSTOM_FIELDS' => "Vlastní pole",
 ];

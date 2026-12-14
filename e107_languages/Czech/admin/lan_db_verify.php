@@ -40,6 +40,7 @@ return [
     'DBVLAN_27' => "Nekonzistence tabulky",
     'DBVLAN_28' => "Nelze použít",
     'DBVLAN_RESULT_INCOMPLETE' => "Některé tabulky nebylo možné zkontrolovat, proto je tento výsledek neúplný. Důvod zjistíte po zapnutí režimu ladění.",
+    'DBVLAN_EXTENDED_FIELD_REFUSED' => "Sloupec [x] nebyl zkontrolován: kontrola databáze nedokázala sestavit user_extended s tímto sloupcem.",
     'DBVLAN_INDEX_REDUNDANT' => "Nadbytečný index",
     'DBVLAN_INDEX_REDUNDANT_NOTE' => "Duplikuje FULLTEXT index [x]; schéma deklaruje ten, takže tento lze odstranit.",
 ];

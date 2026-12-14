@@ -66,4 +66,5 @@ return [
     'LAN_SOCIAL_ADMIN_08' => "Poznámka: Ve většině případů musíte od poskytovatelů sociálního přihlášení získat ID aplikace a tajný klíč.\nPokud je název poskytovatele odkazem, tento odkaz vede na dokumentaci ke konfiguraci přihlašovací aplikace.\n\nPo zapnutí volby [b]Testovací stránka[/b] můžete svou konfiguraci otestovat na následující URL adrese:",
     'LAN_SOCIAL_ADMIN_09' => "URL adresa zpětného volání je:",
     'LAN_SOCIAL_ADMIN_51' => "Systém sociálního přihlášení",
+    'LAN_SOCIAL_ADMIN_MAIN_ADMIN_SETS_SERVER' => "Toto může změnit pouze hlavní administrátor, protože určuje, který server ověřuje totožnost návštěvníka.",
 ];

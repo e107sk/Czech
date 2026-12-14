@@ -18,4 +18,5 @@ return [
     'LAN_PLUGIN_FEATUREBOX_DESCRIPTION' => "Tento plugin vám umožňuje zobrazit blok s textem nad vašimi novinkami. Texty se mohou také měnit, buď náhodně nebo podle daného pořadí.",
     'LAN_PLUGIN_FEATUREBOX_BATCH' => "Přidat položku",
     'LAN_PLUGIN_FEATUREBOX_RSSFEED' => "Toto je zdroj RSS pro položky featureboxu.",
+    'LAN_PLUGIN_FEATUREBOX_PERMISSION' => "Featureboxy a jejich kategorie včetně vlastního JavaScriptu kategorie",
 ];

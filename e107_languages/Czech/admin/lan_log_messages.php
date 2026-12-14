@@ -241,6 +241,7 @@ return [
     'LAN_AL_PLUGMAN_02' => "Plugin aktualizován",
     'LAN_AL_PLUGMAN_03' => "Plugin odinstalován",
     'LAN_AL_PLUGMAN_04' => "Plugin obnoven",
+    'LAN_AL_PLUGMAN_05' => "Soubory pluginu smazány",
     'LAN_AL_EURL_01' => "URL webu změněna",
     'LAN_AL_MISC_01' => "Nastavení stromového menu aktualizováno",
     'LAN_AL_MISC_02' => "Nastavení online menu aktualizováno",

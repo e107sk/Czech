@@ -36,5 +36,7 @@ return [
     'LDAPLAN_12' => "VAROVÁNÍ:  Toto se zobrazí pokud LDAP modul není k dispozici, nastavení vyší metody autentizace na LDAP pravděpodobně nebude fungovat!",
     'LDAPLAN_13' => "Uložit nastavení",
     'LDAPLAN_14' => "OU pro reklamu (např. ou = itdept)",
+    'SHOW_COPY_HELP' => true,
+    'SHOW_CONVERSION_HELP' => true,
     'LAN_AUTHENTICATE_HELP' => "Tuto metodu lze použít k ověření na většině serverech LDAP, včetně eDirectory je Novell\ a je Microsoft\ Active Directory. To vyžaduje, aby si PHP\ LDAP rozšíření je načten. Naleznete na wiki pro další informace.",
 ];

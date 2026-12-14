@@ -98,6 +98,7 @@ return [
     'EXTLAN_84' => "Nápověda",
     'EXTLAN_86' => "Rozšířené pole uživatele byl smazán z tabulky",
     'EXTLAN_87' => "Řazení hodnot",
+    'EXTLAN_INCLUDE_TEXT_SCRIPT_REFUSED' => "Vkládaný text pole, který není prostým seznamem parametrů tagu, nebo který obsahuje obsluhu události jako onfocus, parametr data-* nebo adresu začínající na javascript:, vbscript: nebo data:, mohou uložit pouze členové třídy, která může vkládat &lt;script&gt; a podobné tagy.",
     'EXTLAN_HELP_1' => "<b><i>Parametry:</i></b><br />size - velikost pole<br />maxlength - maximální délka pole<br /><br />class - třída css pro pole<br />style - řetězec stylu css<br /><br />regex - regulární výraz pro ověření<br />regexfail - text při selhání ověření regulárním výrazem",
     'EXTLAN_HELP_2' => "Tento text bude nápověda pro tlačítka výběru (radio)",
     'EXTLAN_HELP_3' => "Tento text je nápovědou pro vysouvací nabídku (drop-down)",

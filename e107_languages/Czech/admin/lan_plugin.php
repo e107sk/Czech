@@ -274,4 +274,7 @@ return [
     'EPL_ADLAN_257' => "Pouze pro čtení",
     'EPL_ADLAN_REFUSED_PULL_TOKEN_MISSING' => "Plugin nebyl aktualizován ze svého Git repozitáře, protože odkaz neobsahoval bezpečnostní token. Spusťte aktualizaci ze Správce pluginů, nikoli ze záložky v prohlížeči nebo z odkazu na jiném webu.",
     'EPL_ADLAN_REFUSED_BUILD_TOKEN_MISSING' => "Soubor s definicí tabulek nebyl zapsán, protože odkaz neobsahoval bezpečnostní token. Spusťte tvůrce pluginů z menu Pluginy, nikoli ze záložky v prohlížeči nebo z odkazu na jiném webu.",
+    'EPL_ADLAN_DELETE_FILES_REFUSED_NO_FOLDER' => "Nic nebylo smazáno, protože adresář pluginu nebyl nalezen.",
+    'EPL_ADLAN_DELETE_FILES_REFUSED_INSTALLED' => "Nic nebylo smazáno, protože plugin je nainstalovaný. Nejprve ho odinstalujte; obrazovka odinstalace může smazat i jeho soubory.",
+    'EPL_ADLAN_DELETE_FILES_PARTLY_LEFT' => "Některé soubory v [x] se nepodařilo smazat. Zkontrolujte oprávnění tohoto adresáře a toho, co v něm zůstalo.",
 ];

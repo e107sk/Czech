@@ -38,4 +38,5 @@ return [
     'CACLAN_28' => "Mezipaměť JS/CSS",
     'CACLAN_29' => "Konsolidovat a ukládat do mezipaměti soubory javascript a kaskádové soubory stylů.",
     'CACLAN_30' => "Vyprázdnit mezipaměť JS/CSS",
+    'CACLAN_EMPTY_SOURCE' => "Vyprázdnit mezipaměť zdrojového kódu",
 ];

@@ -23,6 +23,8 @@ return [
     'LAN_IMA_002' => "Není k dispozici dostatek paměti pro otáčení",
     'LAN_IMA_003' => "Otočení",
     'LAN_IMA_004' => "Změna velikosti",
+    'LAN_IMA_FILE_KEPT_OUTSIDE_MEDIA' => "[x] se nachází mimo adresář médií, proto byl ponechán.",
+    'LAN_IMA_FILE_KEPT_OUTSIDE_AVATARS' => "[x] se nachází mimo adresář avatarů, proto byl ponechán.",
     'IMALAN_1' => "Povolit ukládání obrázků",
     'IMALAN_2' => "Zobrazovat obrázky, použije se pro celý web (i v komentářích, apod.), které byly vloženy pomocí [img] BBCode",
     'IMALAN_3' => "Metoda pro změnu velikosti",

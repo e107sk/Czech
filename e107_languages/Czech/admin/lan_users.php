@@ -227,5 +227,6 @@ return [
     'USRLAN_AS_2' => "Odhlásit se z účtu [x]",
     'USRLAN_AS_3' => "Již jste přihlášeni jako jiný uživatel. Nejdříve se odhlašte.",
     'USRLAN_EMU_1' => "Emulovat oprávnění uživatele [x] (administrace)",
+    'USRLAN_RESEND_NOT_PENDING' => "Aktivační e-mail nebyl odeslán, protože tento účet nečeká na aktivaci.",
     'USRLAN_REFUSED_TOKEN_MISSING' => "Akce nebyla provedena, protože odkaz neobsahoval bezpečnostní token. Spusťte ji ze seznamu uživatelů, nikoli ze záložky v prohlížeči nebo z odkazu na jiném webu.",
 ];

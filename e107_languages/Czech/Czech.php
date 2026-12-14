@@ -105,6 +105,7 @@ return [
     "LAN_PREVIOUS" => "Předchozí",
     "LAN_LOGIN" => "Přihlásit se",
     "LAN_LOGOUT" => "Odhlásit se",
+    'LAN_LOGOUT_CONFIRM_QUESTION' => "Opravdu se chcete odhlásit?",
     "LAN_LOGOUT_REFUSED_TOKEN_MISSING" => "Nebyli jste odhlášeni, protože odkaz neobsahoval bezpečnostní token. Použijte odkaz pro odhlášení v menu tohoto webu, nikoli záložku v prohlížeči nebo odkaz z jiného webu.",
     "LAN_VERIFY" => "Ověřit",
     "LAN_SETTINGS" => "Nastavení",
@@ -115,6 +116,7 @@ return [
     "LAN_FILE" => "Soubor",
     "LAN_YOUTUBE_VIDEO" => "Video z YouTube",
     "LAN_YOUTUBE_PLAYLIST" => "Playlist z YouTube",
+    'LAN_SANITISED' => "Vyčištěno",
     "LAN_FILETYPES" => "Typy souborů",
     "LAN_FILE_NOT_FOUND" => "Soubor nebyl nalezen",
     "LAN_FILES" => "Soubory",
@@ -151,5 +153,6 @@ return [
     "LAN_CHOOSE_FILE" => "Vybrat soubor",
     "LAN_REQUIRED" => "Požadované",
     'LAN_UNSUBSCRIBE_SIGN_IN' => "Tento odkaz pro odhlášení odběru již nelze použít. Přihlaste se a spravujte své odběry ve [svém nastavení].",
+    'LAN_LINK_SCRIPT_SCHEME_REFUSED' => "Adresu, která začíná na javascript:, vbscript: nebo data:, mohou uložit pouze členové třídy, která může vkládat &lt;script&gt; a podobné tagy.",
     "LAN_DEVELOPERMODE_CHECK" => "[b] Režim pro vývojáře je aktuálně zapnutý. Tento režim používejte pouze při vývoji! [/b] [br] Pokud používáte váš web v živé produkci, deaktivujte režim vývojáře. Je-li povolen režim vývojáře, mohou být citlivé informace zobrazeny veřejnosti!"
 ];

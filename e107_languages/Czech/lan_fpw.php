@@ -48,4 +48,7 @@ return [
     'LAN_FPW_101' => "Není se čeho bát. Jednoduše vložte svoji e-mailovou adresu a my vám zašleme e-mail s instrukcemi na obnovení hesla.",
     'LAN_FPW_102' => "Obnovit heslo",
     'LAN_FPW_MISCONFIGURED' => "Obnovení hesla je momentálně nedostupné kvůli chybě v nastavení webu. Kontaktujte prosím administrátora webu.",
+    'LAN_FPW_ADMIN_ATTEMPT' => "Pokus o obnovení hesla k účtu hlavního administrátora",
+    'LAN_FPW_ADMIN_ATTEMPT_SUMMARY' => "Od [y] byly odmítnuty pokusy o obnovení hesla hlavního administrátora ([x]), poslední v [z].",
+    'LAN_FPW_ADMIN_ATTEMPT_LAST_FROM' => "Poslední přišel z [x].",
 ];

@@ -122,4 +122,5 @@ return [
     'LAN_SIGNUP_124' => "Registrací souhlasíte s našimi [x] a našimi [y].",
     'LAN_SIGNUP_125' => "Min. [x] znaků.",
     'LAN_SIGNUP_REFUSED_TOKEN_MISSING' => "Testovací aktivační e-mail nebyl odeslán, protože odkaz neobsahoval bezpečnostní token. Použijte tlačítko na registrační stránce, nikoli záložku v prohlížeči nebo odkaz na jiném webu.",
+    'LAN_SIGNUP_RESEND_ANSWERED' => "Pokud tyto údaje odpovídají účtu, který zde ještě čeká na aktivaci, aktivační e-mail je na cestě. Před další žádostí počkejte několik minut, než dorazí.",
 ];

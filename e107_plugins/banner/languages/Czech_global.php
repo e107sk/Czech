@@ -16,4 +16,5 @@
 return [
     'LAN_PLUGIN_BANNER_NAME' => "Bannery",
     'LAN_PLUGIN_BANNER_DESCRIPTION' => "Přidá reklamní bannery na vaše webové stránky.",
+    'LAN_PLUGIN_BANNER_PERMISSION' => "Bannery, klienti a kampaně včetně souborů bannerů s HTML a JavaScriptem",
 ];

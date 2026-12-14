@@ -62,4 +62,5 @@ nahrávání souborů .php ani jiných typů spustitelných skriptů.",
     'UPLLAN_68' => "SQL chyba:",
     'UPLLAN_69' => "Importováno",
     'UPLLAN_70' => "Odesláno do [x]",
+    'UPLLAN_ACTIVATION_REFUSED_OWNER_MISSING' => "Plugin [x] není nainstalovaný nebo nepřijímá nahrané soubory - aktivace není možná.",
 ];

@@ -103,4 +103,5 @@ return [
     'LAN_SEARCH_98' => "Novinky",
     'LAN_SEARCH_201' => "Prosím přeformulujte dotaz",
     'LAN_SEARCH_202' => "Rozšířené vyhledávání",
+    'LAN_SEARCH_ADVANCED_ONE_TYPE_ONLY' => "Chcete-li zobrazit rozšířené možnosti, zvolte jeden typ vyhledávání.",
 ];
