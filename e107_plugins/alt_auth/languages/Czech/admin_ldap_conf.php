@@ -23,7 +23,7 @@
 
 return [
     'LDAPLAN_1' => "Adresa serveru",
-    'LDAPLAN_2' => "Základní DN nebo doména<br>LDAP - zadejte Dn_databáze<br>AD - zadejte úplný název domény např ad.mydomain.co.uk",
+    'LDAPLAN_2' => "Base DN nebo doména<br />LDAP - zadejte BaseDN<br />AD - zadejte fqdn, např. ad.mojedomena.cz",
     'LDAPLAN_3' => "Uživatel pro procházení LDAP<br />Úplný kontext uživatele, který může prohledávat adresář.",
     'LDAPLAN_4' => "Heslo pro procházení LDAP<br />Heslo uživatele pro procházení LDAP.",
     'LDAPLAN_5' => "LDAP verze",
